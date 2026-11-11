@@ -1,0 +1,227 @@
+{
+ "ozet": {
+  "tarih": "2026-11-11T13:37:18.830Z",
+  "genislik": 390,
+  "enjekte": false,
+  "sayfa": 7,
+  "rota": 1,
+  "rotaToplam": 95,
+  "trKalan": 8,
+  "trGorunur": 8,
+  "eksik": 7,
+  "tasmaSayfa": 0,
+  "hataSayfa": 0,
+  "dilEnDegil": []
+ },
+ "sayfalar": [
+  {
+   "url": "#/uzmanla-calisma",
+   "kip": "misafir",
+   "hal": "",
+   "ekran": "kurumsal",
+   "son": "#/uzmanla-calisma",
+   "dil": "en",
+   "tr": [],
+   "eksik": [],
+   "tasma": [],
+   "sw": 0,
+   "kesik": [],
+   "hata": [],
+   "popup": []
+  },
+  {
+   "url": "#/uzmanla-calisma",
+   "kip": "uye",
+   "hal": "",
+   "ekran": "kurumsal",
+   "son": "#/uzmanla-calisma",
+   "dil": "en",
+   "tr": [],
+   "eksik": [],
+   "tasma": [],
+   "sw": 0,
+   "kesik": [],
+   "hata": [],
+   "popup": [
+    {
+     "tetik": "Menu",
+     "tr": [],
+     "tasma": []
+    }
+   ]
+  },
+  {
+   "url": "#/uzmanla-calisma?hal=cevrimdisi",
+   "kip": "uye",
+   "hal": "cevrimdisi",
+   "ekran": "kurumsal",
+   "son": "#/uzmanla-calisma?hal=cevrimdisi",
+   "dil": "en",
+   "tr": [],
+   "eksik": [],
+   "tasma": [],
+   "sw": 0,
+   "kesik": [],
+   "hata": [],
+   "popup": []
+  },
+  {
+   "url": "#/uzmanla-calisma?hal=giris",
+   "kip": "uye",
+   "hal": "giris",
+   "ekran": "kurumsal",
+   "son": "#/uzmanla-calisma?hal=giris",
+   "dil": "en",
+   "tr": [],
+   "eksik": [],
+   "tasma": [],
+   "sw": 0,
+   "kesik": [],
+   "hata": [],
+   "popup": []
+  },
+  {
+   "url": "#/uzmanla-calisma?hal=hata",
+   "kip": "uye",
+   "hal": "hata",
+   "ekran": "kurumsal",
+   "son": "#/uzmanla-calisma?hal=hata",
+   "dil": "en",
+   "tr": [],
+   "eksik": [],
+   "tasma": [],
+   "sw": 0,
+   "kesik": [],
+   "hata": [],
+   "popup": []
+  },
+  {
+   "url": "#/uzmanla-calisma?hal=kilitli",
+   "kip": "uye",
+   "hal": "kilitli",
+   "ekran": "kurumsal",
+   "son": "#/uzmanla-calisma?hal=kilitli",
+   "dil": "en",
+   "tr": [
+    {
+     "m": "Bu bölüm",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "üyelikte. Pro planları henüz satışa açılmadı; bugün Pro için ödeme alınmıyor.",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Fiyatlar örnektir; Pro ve Pro Max için tutar henüz belirlenmedi.",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Gelişmiş programlar",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Kişisel beslenme planı ve PDF çıktısı",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Gelişmiş menü planlama",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Sınırsız kayıt geçmişi",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Sağlık dosyası: belge, tahlil ve dışa aktarım",
+     "tur": "metin",
+     "gorunur": true
+    }
+   ],
+   "eksik": [
+    "Bu bölüm **Pro** üyelikte. Pro planları henüz satışa açılmadı; bugün Pro için ödeme alınmıyor.",
+    "Fiyatlar örnektir; Pro ve Pro Max için tutar henüz belirlenmedi.",
+    "Gelişmiş programlar",
+    "Kişisel beslenme planı ve PDF çıktısı",
+    "Gelişmiş menü planlama",
+    "Sınırsız kayıt geçmişi",
+    "Sağlık dosyası: belge, tahlil ve dışa aktarım"
+   ],
+   "tasma": [],
+   "sw": 0,
+   "kesik": [],
+   "hata": [],
+   "popup": []
+  },
+  {
+   "url": "#/uzmanla-calisma?hal=yukleniyor",
+   "kip": "uye",
+   "hal": "yukleniyor",
+   "ekran": "kurumsal",
+   "son": "#/uzmanla-calisma?hal=yukleniyor",
+   "dil": "en",
+   "tr": [],
+   "eksik": [],
+   "tasma": [],
+   "sw": 0,
+   "kesik": [],
+   "hata": [],
+   "popup": []
+  }
+ ],
+ "trTum": {
+  "Bu bölüm": [
+   "uye #/uzmanla-calisma?hal=kilitli"
+  ],
+  "üyelikte. Pro planları henüz satışa açılmadı; bugün Pro için ödeme alınmıyor.": [
+   "uye #/uzmanla-calisma?hal=kilitli"
+  ],
+  "Fiyatlar örnektir; Pro ve Pro Max için tutar henüz belirlenmedi.": [
+   "uye #/uzmanla-calisma?hal=kilitli"
+  ],
+  "Gelişmiş programlar": [
+   "uye #/uzmanla-calisma?hal=kilitli"
+  ],
+  "Kişisel beslenme planı ve PDF çıktısı": [
+   "uye #/uzmanla-calisma?hal=kilitli"
+  ],
+  "Gelişmiş menü planlama": [
+   "uye #/uzmanla-calisma?hal=kilitli"
+  ],
+  "Sınırsız kayıt geçmişi": [
+   "uye #/uzmanla-calisma?hal=kilitli"
+  ],
+  "Sağlık dosyası: belge, tahlil ve dışa aktarım": [
+   "uye #/uzmanla-calisma?hal=kilitli"
+  ]
+ },
+ "eksikTum": {
+  "Bu bölüm **Pro** üyelikte. Pro planları henüz satışa açılmadı; bugün Pro için ödeme alınmıyor.": [
+   "uye #/uzmanla-calisma?hal=kilitli"
+  ],
+  "Fiyatlar örnektir; Pro ve Pro Max için tutar henüz belirlenmedi.": [
+   "uye #/uzmanla-calisma?hal=kilitli"
+  ],
+  "Gelişmiş programlar": [
+   "uye #/uzmanla-calisma?hal=kilitli"
+  ],
+  "Kişisel beslenme planı ve PDF çıktısı": [
+   "uye #/uzmanla-calisma?hal=kilitli"
+  ],
+  "Gelişmiş menü planlama": [
+   "uye #/uzmanla-calisma?hal=kilitli"
+  ],
+  "Sınırsız kayıt geçmişi": [
+   "uye #/uzmanla-calisma?hal=kilitli"
+  ],
+  "Sağlık dosyası: belge, tahlil ve dışa aktarım": [
+   "uye #/uzmanla-calisma?hal=kilitli"
+  ]
+ }
+}

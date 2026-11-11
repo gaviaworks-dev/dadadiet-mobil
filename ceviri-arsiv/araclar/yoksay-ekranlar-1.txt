@@ -1,0 +1,52 @@
+# ekranlar-1: görünmeyen ya da parça adaylar. Satır başına bir tam metin (eksik-ekranlar-1.txt'teki gibi).
+# Kod/kimlik dizgisi (ekranda metin olarak görünmez ya da çevrilmez kimlik): tarih ISO eki, talep/öneri numarası.
+{}T12:00:00
+DD-2026-{}
+O-{}
+# ara.js ARACLAR 5. alan: yalnız arama eşleştirmesinde kullanılan gizli anahtar sözcükler (ekranda görünmez).
+fotoğraf yemek
+restoran lokanta
+kan sonuç
+ürün paket
+katkı içerik
+konuş mikrofon
+ritim pencere aralıklı 16:8 14:10 18:6
+tabak puan
+alternatif yerine
+fazla yedim
+karşılaştır
+randevu uzman
+grafik bel yağ
+# Veri metnine .replace() ile koyu eklenen parça: tam cümle veri grubunda (veri-icerik) çevrilir; motor ** olmadan sözlükte bulur.
+ne kadar
+**ne kadar**
+Gramlar
+**Gramlar**
+teşhis değildir
+**teşhis değildir**
+100 üzerinden
+**100 üzerinden**
+# Bağlamla çevrilen kısa metin (C.baglam): besin-ara sekmesi "Son" → Recent, hedef sheet'i aktivite "Çok" → High.
+Son
+Çok
+# Regex kalıbıyla karşılanan şablonlar (kapsam.py örnek doldurması regex'i tutturamaz; motorla gerçek metinle doğrulandı, rapor-ekranlar-1.md).
+; {} da olabilir
+Bunu **{}** olarak okudum{}.
+Bu tabakla günün kalanı **{} kcal** olur.{}
+Bu tabak kalan hedefinin **{} kcal üstünde**.{}
+Tahmin güncellendi: **{} → {} kcal**.{}
+“**{}**” için {} bulamadık. Tümü sekmesine ya da **başka bir aramaya** bakabilirsin.
+Hatırlatıcı {} · {} öğün
+Uygulama kilidi {} · iki adımlı doğrulama {}
+**Titreşim** {}
+Takip geçmişini artık **{}** görür
+Öğün hatırlatıcısı {}
+Kilit **{}** devreye girer
+**{}** hesabın {}
+Bir porsiyon **{} g**, **{} kcal** eder.{}
+**1 {}:** {}, {} g{}.
+**1 {}:** {} g{}.
+Yeme pencerin **{}-{}** ({}:{}). Öğün saatlerini diyetisyenin belirledi; **değişiklik için** ona yazabilirsin.
+Notun **{}** adlı diyetisyenine{} iletilir.
+**{}** {}; hatırlatma **{}** gelir.{}
+Hatırlatma öğünden {} kilit ekranına düşer. Öğün seç, nasıl görüneceğine bak.

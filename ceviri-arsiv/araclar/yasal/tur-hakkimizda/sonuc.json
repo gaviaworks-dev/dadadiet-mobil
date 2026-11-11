@@ -1,0 +1,261 @@
+{
+ "ozet": {
+  "tarih": "2026-11-11T13:36:36.168Z",
+  "genislik": 390,
+  "enjekte": false,
+  "sayfa": 7,
+  "rota": 1,
+  "rotaToplam": 95,
+  "trKalan": 9,
+  "trGorunur": 9,
+  "eksik": 8,
+  "tasmaSayfa": 0,
+  "hataSayfa": 0,
+  "dilEnDegil": []
+ },
+ "sayfalar": [
+  {
+   "url": "#/hakkimizda",
+   "kip": "misafir",
+   "hal": "",
+   "ekran": "kurumsal",
+   "son": "#/hakkimizda",
+   "dil": "en",
+   "tr": [
+    {
+     "m": "Yasal ve iletişim",
+     "tur": "metin",
+     "gorunur": true
+    }
+   ],
+   "eksik": [
+    "Yasal ve iletişim"
+   ],
+   "tasma": [],
+   "sw": 0,
+   "kesik": [],
+   "hata": [],
+   "popup": []
+  },
+  {
+   "url": "#/hakkimizda",
+   "kip": "uye",
+   "hal": "",
+   "ekran": "kurumsal",
+   "son": "#/hakkimizda",
+   "dil": "en",
+   "tr": [
+    {
+     "m": "Yasal ve iletişim",
+     "tur": "metin",
+     "gorunur": true
+    }
+   ],
+   "eksik": [
+    "Yasal ve iletişim"
+   ],
+   "tasma": [],
+   "sw": 0,
+   "kesik": [],
+   "hata": [],
+   "popup": [
+    {
+     "tetik": "Menu",
+     "tr": [],
+     "tasma": []
+    }
+   ]
+  },
+  {
+   "url": "#/hakkimizda?hal=cevrimdisi",
+   "kip": "uye",
+   "hal": "cevrimdisi",
+   "ekran": "kurumsal",
+   "son": "#/hakkimizda?hal=cevrimdisi",
+   "dil": "en",
+   "tr": [
+    {
+     "m": "Yasal ve iletişim",
+     "tur": "metin",
+     "gorunur": true
+    }
+   ],
+   "eksik": [
+    "Yasal ve iletişim"
+   ],
+   "tasma": [],
+   "sw": 0,
+   "kesik": [],
+   "hata": [],
+   "popup": []
+  },
+  {
+   "url": "#/hakkimizda?hal=giris",
+   "kip": "uye",
+   "hal": "giris",
+   "ekran": "kurumsal",
+   "son": "#/hakkimizda?hal=giris",
+   "dil": "en",
+   "tr": [],
+   "eksik": [],
+   "tasma": [],
+   "sw": 0,
+   "kesik": [],
+   "hata": [],
+   "popup": []
+  },
+  {
+   "url": "#/hakkimizda?hal=hata",
+   "kip": "uye",
+   "hal": "hata",
+   "ekran": "kurumsal",
+   "son": "#/hakkimizda?hal=hata",
+   "dil": "en",
+   "tr": [],
+   "eksik": [],
+   "tasma": [],
+   "sw": 0,
+   "kesik": [],
+   "hata": [],
+   "popup": []
+  },
+  {
+   "url": "#/hakkimizda?hal=kilitli",
+   "kip": "uye",
+   "hal": "kilitli",
+   "ekran": "kurumsal",
+   "son": "#/hakkimizda?hal=kilitli",
+   "dil": "en",
+   "tr": [
+    {
+     "m": "Bu bölüm",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "üyelikte. Pro planları henüz satışa açılmadı; bugün Pro için ödeme alınmıyor.",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Fiyatlar örnektir; Pro ve Pro Max için tutar henüz belirlenmedi.",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Gelişmiş programlar",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Kişisel beslenme planı ve PDF çıktısı",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Gelişmiş menü planlama",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Sınırsız kayıt geçmişi",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Sağlık dosyası: belge, tahlil ve dışa aktarım",
+     "tur": "metin",
+     "gorunur": true
+    }
+   ],
+   "eksik": [
+    "Bu bölüm **Pro** üyelikte. Pro planları henüz satışa açılmadı; bugün Pro için ödeme alınmıyor.",
+    "Fiyatlar örnektir; Pro ve Pro Max için tutar henüz belirlenmedi.",
+    "Gelişmiş programlar",
+    "Kişisel beslenme planı ve PDF çıktısı",
+    "Gelişmiş menü planlama",
+    "Sınırsız kayıt geçmişi",
+    "Sağlık dosyası: belge, tahlil ve dışa aktarım"
+   ],
+   "tasma": [],
+   "sw": 0,
+   "kesik": [],
+   "hata": [],
+   "popup": []
+  },
+  {
+   "url": "#/hakkimizda?hal=yukleniyor",
+   "kip": "uye",
+   "hal": "yukleniyor",
+   "ekran": "kurumsal",
+   "son": "#/hakkimizda?hal=yukleniyor",
+   "dil": "en",
+   "tr": [],
+   "eksik": [],
+   "tasma": [],
+   "sw": 0,
+   "kesik": [],
+   "hata": [],
+   "popup": []
+  }
+ ],
+ "trTum": {
+  "Yasal ve iletişim": [
+   "uye #/hakkimizda?hal=cevrimdisi",
+   "uye #/hakkimizda",
+   "misafir #/hakkimizda"
+  ],
+  "Bu bölüm": [
+   "uye #/hakkimizda?hal=kilitli"
+  ],
+  "üyelikte. Pro planları henüz satışa açılmadı; bugün Pro için ödeme alınmıyor.": [
+   "uye #/hakkimizda?hal=kilitli"
+  ],
+  "Fiyatlar örnektir; Pro ve Pro Max için tutar henüz belirlenmedi.": [
+   "uye #/hakkimizda?hal=kilitli"
+  ],
+  "Gelişmiş programlar": [
+   "uye #/hakkimizda?hal=kilitli"
+  ],
+  "Kişisel beslenme planı ve PDF çıktısı": [
+   "uye #/hakkimizda?hal=kilitli"
+  ],
+  "Gelişmiş menü planlama": [
+   "uye #/hakkimizda?hal=kilitli"
+  ],
+  "Sınırsız kayıt geçmişi": [
+   "uye #/hakkimizda?hal=kilitli"
+  ],
+  "Sağlık dosyası: belge, tahlil ve dışa aktarım": [
+   "uye #/hakkimizda?hal=kilitli"
+  ]
+ },
+ "eksikTum": {
+  "Yasal ve iletişim": [
+   "uye #/hakkimizda?hal=cevrimdisi",
+   "uye #/hakkimizda",
+   "misafir #/hakkimizda"
+  ],
+  "Bu bölüm **Pro** üyelikte. Pro planları henüz satışa açılmadı; bugün Pro için ödeme alınmıyor.": [
+   "uye #/hakkimizda?hal=kilitli"
+  ],
+  "Fiyatlar örnektir; Pro ve Pro Max için tutar henüz belirlenmedi.": [
+   "uye #/hakkimizda?hal=kilitli"
+  ],
+  "Gelişmiş programlar": [
+   "uye #/hakkimizda?hal=kilitli"
+  ],
+  "Kişisel beslenme planı ve PDF çıktısı": [
+   "uye #/hakkimizda?hal=kilitli"
+  ],
+  "Gelişmiş menü planlama": [
+   "uye #/hakkimizda?hal=kilitli"
+  ],
+  "Sınırsız kayıt geçmişi": [
+   "uye #/hakkimizda?hal=kilitli"
+  ],
+  "Sağlık dosyası: belge, tahlil ve dışa aktarım": [
+   "uye #/hakkimizda?hal=kilitli"
+  ]
+ }
+}

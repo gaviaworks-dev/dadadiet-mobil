@@ -1,0 +1,12 @@
+EN turu 2026-11-11T13:40:35.887Z · 390px · dd-dil.js index.html’de
+rota 2/95 · sayfa 18 · TR kalan (tekil) 28 (görünür 28) · __ddEksik (TR) 25 · taşma 0 sayfa · hata 0 sayfa
+
+## Rota bazında TR kalan (tekil metin)
+  18  #/yasal  ·  Sürüm 1.1 · 11 Kasım 2026 | Sürüm 1.0 · 28 Ekim 2026 | Sürüm 1.0 · 19 Ağustos 2026 | Sürüm 1.4 · 11 Kasım 2026 | Sürüm 1.0 · 14 Eylül 2026 | Metin ara
+  14  #/yasal/:slug  ·  Sürüm 1.0 · Son güncelleme 28 Ekim 2026 | 8 başlık | Önceki metin | Sonraki metin | 10 başlık | Sürüm 1.1 · Son güncelleme 11 Kasım 2026
+
+## Taşma
+
+## Kesik düğme/etiket
+
+## Hata

@@ -1,0 +1,75 @@
+# EN turunda Türkçe sayılmayan özel adlar (tasks/ceviri/en-tur.cjs okur; sözcük öbeği olarak metnin içinden de düşülür).
+# Sahibi: lead/D0. Grup ajanları buraya YAZMAZ: kendi grubundaki çevrilmeyen adları (yemek adı, mekan, kişi) kendi sözlüğünde
+# DD.ceviri.ayni([...]) ile bildirir; en-tur o listeyi de sayfadan alıp aynı şekilde düşer. Liste kısa ve gerekçeli kalır.
+
+# Marka ve ürün adı (çevrilmez, STIL.md terim sözlüğü)
+Dada
+Dada Diet
+Dada Diet Pro
+Dada Gastro
+Dada Fit
+
+# Örnek kişi adları (veri/kullanici.js, veri/diyetisyenler.js): özel ad çevrilmez
+Zeynep
+Zeynep Kaya
+Nehir Tunalı
+Lale Erkmen
+Pelin Ardıç
+Ceren Soylu
+Alp Karataş
+Onur Sezer
+Melis Güven
+
+# Yer adları (resmi ad; İngilizcede de Türkçe harfle yazılır)
+Türkiye
+İstanbul
+Ankara
+İzmir
+Çankaya
+
+# Kurum, mevzuat ve kaynak adları (resmi ad; ilk geçişte EN açıklama sözlükte verilir)
+KVKK
+MERSİS
+e-Nabız
+E-Nabız
+TÜBER
+TÜBER 2022
+
+# Dil adları (dil seçicide her dil kendi adıyla yazılır)
+Türkçe
+
+# Türk yemek, besin ve ürün adları: yerleşik İngilizcesi yok, STIL.md §5 gereği adı aynen kalır ve EN cümlenin İÇİNDE geçer
+# ("Kayseri pastırma, coated in çemen paste…"). Sözlüklerdeki C.ayni yalnız tam metni karşılar; cümle içi geçiş için burada.
+# Kaynak: rapor-veri-icerik.md §6, rapor-veri-program.md §4 önerileri + EN sözlük değerlerinde Türkçe harfli kalan adlar (11 Kasım, cekirdek-galeri).
+# Yalnız Türkçe harfli adlar (harfsizler zaten Türkçe sayılmaz). Genel Türkçe sözcük EKLENMEZ (gerçek Türkçeyi gizler).
+Çılbır
+Kısır
+Mantı
+İmambayıldı
+İmam bayıldı
+Keşkül
+Aşure
+Şekerpare
+Çökelek
+Acılı Ezme
+Cacık
+Mıhlama
+Gözleme
+Poğaça
+Karnıyarık
+Gavurdağı
+Şalgam
+Pastırma
+Ocakbaşı
+mücver
+çemen
+altıntop
+Hacıhaliloğlu
+Yalova İncisi
+Maraş
+TürKomp
+
+# Yer ve mekân adları (EN cümle içinde)
+Ürgüp
+Swissôtel Büyük Efes
+Tandır House

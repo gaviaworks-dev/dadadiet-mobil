@@ -1,0 +1,1025 @@
+{
+ "ozet": {
+  "tarih": "2026-11-11T13:40:35.887Z",
+  "genislik": 390,
+  "enjekte": false,
+  "sayfa": 18,
+  "rota": 2,
+  "rotaToplam": 95,
+  "trKalan": 28,
+  "trGorunur": 28,
+  "eksik": 25,
+  "tasmaSayfa": 0,
+  "hataSayfa": 0,
+  "dilEnDegil": []
+ },
+ "sayfalar": [
+  {
+   "url": "#/yasal",
+   "kip": "misafir",
+   "hal": "",
+   "ekran": "yasal",
+   "son": "#/yasal",
+   "dil": "en",
+   "tr": [
+    {
+     "m": "Sürüm 1.1 · 11 Kasım 2026",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Sürüm 1.0 · 28 Ekim 2026",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Sürüm 1.0 · 19 Ağustos 2026",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Sürüm 1.4 · 11 Kasım 2026",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Sürüm 1.0 · 14 Eylül 2026",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Metin ara",
+     "tur": "placeholder",
+     "gorunur": true
+    },
+    {
+     "m": "Metin ara",
+     "tur": "aria-label",
+     "gorunur": true
+    }
+   ],
+   "eksik": [
+    "Sürüm 1.1 · 11 Kasım 2026",
+    "Sürüm 1.0 · 28 Ekim 2026",
+    "Sürüm 1.0 · 19 Ağustos 2026",
+    "Sürüm 1.4 · 11 Kasım 2026",
+    "Sürüm 1.0 · 14 Eylül 2026",
+    "Metin ara"
+   ],
+   "tasma": [],
+   "sw": 0,
+   "kesik": [],
+   "hata": [],
+   "popup": []
+  },
+  {
+   "url": "#/yasal",
+   "kip": "uye",
+   "hal": "",
+   "ekran": "yasal",
+   "son": "#/yasal",
+   "dil": "en",
+   "tr": [
+    {
+     "m": "Sürüm 1.1 · 11 Kasım 2026",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Sürüm 1.0 · 28 Ekim 2026",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Sürüm 1.0 · 19 Ağustos 2026",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Sürüm 1.4 · 11 Kasım 2026",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Sürüm 1.0 · 14 Eylül 2026",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Metin ara",
+     "tur": "placeholder",
+     "gorunur": true
+    },
+    {
+     "m": "Metin ara",
+     "tur": "aria-label",
+     "gorunur": true
+    }
+   ],
+   "eksik": [
+    "Sürüm 1.1 · 11 Kasım 2026",
+    "Sürüm 1.0 · 28 Ekim 2026",
+    "Sürüm 1.0 · 19 Ağustos 2026",
+    "Sürüm 1.4 · 11 Kasım 2026",
+    "Sürüm 1.0 · 14 Eylül 2026",
+    "Metin ara"
+   ],
+   "tasma": [],
+   "sw": 0,
+   "kesik": [],
+   "hata": [],
+   "popup": [
+    {
+     "tetik": "Menu",
+     "tr": [],
+     "tasma": []
+    }
+   ]
+  },
+  {
+   "url": "#/yasal?hal=bos",
+   "kip": "uye",
+   "hal": "bos",
+   "ekran": "yasal",
+   "son": "#/yasal?hal=bos",
+   "dil": "en",
+   "tr": [
+    {
+     "m": "Metin henüz yayımlanmadı",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Metin yayımlandığında burada okunabilecek.",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Yayımlanan bütün metinler",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Yasal Metinler sayfasında.",
+     "tur": "metin",
+     "gorunur": true
+    }
+   ],
+   "eksik": [
+    "Metin henüz yayımlanmadı",
+    "Metin yayımlandığında burada okunabilecek. **Yayımlanan bütün metinler** Yasal Metinler sayfasında."
+   ],
+   "tasma": [],
+   "sw": 0,
+   "kesik": [],
+   "hata": [],
+   "popup": []
+  },
+  {
+   "url": "#/yasal?hal=cevrimdisi",
+   "kip": "uye",
+   "hal": "cevrimdisi",
+   "ekran": "yasal",
+   "son": "#/yasal?hal=cevrimdisi",
+   "dil": "en",
+   "tr": [
+    {
+     "m": "Sürüm 1.1 · 11 Kasım 2026",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Sürüm 1.0 · 28 Ekim 2026",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Sürüm 1.0 · 19 Ağustos 2026",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Sürüm 1.4 · 11 Kasım 2026",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Sürüm 1.0 · 14 Eylül 2026",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Metin ara",
+     "tur": "placeholder",
+     "gorunur": true
+    },
+    {
+     "m": "Metin ara",
+     "tur": "aria-label",
+     "gorunur": true
+    }
+   ],
+   "eksik": [
+    "Sürüm 1.1 · 11 Kasım 2026",
+    "Sürüm 1.0 · 28 Ekim 2026",
+    "Sürüm 1.0 · 19 Ağustos 2026",
+    "Sürüm 1.4 · 11 Kasım 2026",
+    "Sürüm 1.0 · 14 Eylül 2026",
+    "Metin ara"
+   ],
+   "tasma": [],
+   "sw": 0,
+   "kesik": [],
+   "hata": [],
+   "popup": []
+  },
+  {
+   "url": "#/yasal?hal=giris",
+   "kip": "uye",
+   "hal": "giris",
+   "ekran": "yasal",
+   "son": "#/yasal?hal=giris",
+   "dil": "en",
+   "tr": [],
+   "eksik": [],
+   "tasma": [],
+   "sw": 0,
+   "kesik": [],
+   "hata": [],
+   "popup": []
+  },
+  {
+   "url": "#/yasal?hal=hata",
+   "kip": "uye",
+   "hal": "hata",
+   "ekran": "yasal",
+   "son": "#/yasal?hal=hata",
+   "dil": "en",
+   "tr": [],
+   "eksik": [],
+   "tasma": [],
+   "sw": 0,
+   "kesik": [],
+   "hata": [],
+   "popup": []
+  },
+  {
+   "url": "#/yasal?hal=kilitli",
+   "kip": "uye",
+   "hal": "kilitli",
+   "ekran": "yasal",
+   "son": "#/yasal?hal=kilitli",
+   "dil": "en",
+   "tr": [
+    {
+     "m": "Bu bölüm",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "üyelikte. Pro planları henüz satışa açılmadı; bugün Pro için ödeme alınmıyor.",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Fiyatlar örnektir; Pro ve Pro Max için tutar henüz belirlenmedi.",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Gelişmiş programlar",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Kişisel beslenme planı ve PDF çıktısı",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Gelişmiş menü planlama",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Sınırsız kayıt geçmişi",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Sağlık dosyası: belge, tahlil ve dışa aktarım",
+     "tur": "metin",
+     "gorunur": true
+    }
+   ],
+   "eksik": [
+    "Bu bölüm **Pro** üyelikte. Pro planları henüz satışa açılmadı; bugün Pro için ödeme alınmıyor.",
+    "Fiyatlar örnektir; Pro ve Pro Max için tutar henüz belirlenmedi.",
+    "Gelişmiş programlar",
+    "Kişisel beslenme planı ve PDF çıktısı",
+    "Gelişmiş menü planlama",
+    "Sınırsız kayıt geçmişi",
+    "Sağlık dosyası: belge, tahlil ve dışa aktarım"
+   ],
+   "tasma": [],
+   "sw": 0,
+   "kesik": [],
+   "hata": [],
+   "popup": []
+  },
+  {
+   "url": "#/yasal?hal=yukleniyor",
+   "kip": "uye",
+   "hal": "yukleniyor",
+   "ekran": "yasal",
+   "son": "#/yasal?hal=yukleniyor",
+   "dil": "en",
+   "tr": [],
+   "eksik": [],
+   "tasma": [],
+   "sw": 0,
+   "kesik": [],
+   "hata": [],
+   "popup": []
+  },
+  {
+   "url": "#/yasal/cerez",
+   "kip": "uye",
+   "hal": "",
+   "ekran": "yasal",
+   "son": "#/yasal/cerez",
+   "dil": "en",
+   "tr": [
+    {
+     "m": "Sürüm 1.0 · Son güncelleme 28 Ekim 2026",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "8 başlık",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Önceki metin",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Sonraki metin",
+     "tur": "metin",
+     "gorunur": true
+    }
+   ],
+   "eksik": [
+    "Sürüm 1.0 · Son güncelleme 28 Ekim 2026",
+    "8 başlık",
+    "Önceki metin",
+    "Sonraki metin"
+   ],
+   "tasma": [],
+   "sw": 0,
+   "kesik": [],
+   "hata": [],
+   "popup": [
+    {
+     "tetik": "Menu",
+     "tr": [],
+     "tasma": []
+    }
+   ]
+  },
+  {
+   "url": "#/yasal/diyetisyen-dogrulama",
+   "kip": "uye",
+   "hal": "",
+   "ekran": "yasal",
+   "son": "#/yasal/diyetisyen-dogrulama",
+   "dil": "en",
+   "tr": [
+    {
+     "m": "Sürüm 1.0 · Son güncelleme 28 Ekim 2026",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "10 başlık",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Önceki metin",
+     "tur": "metin",
+     "gorunur": true
+    }
+   ],
+   "eksik": [
+    "Sürüm 1.0 · Son güncelleme 28 Ekim 2026",
+    "10 başlık",
+    "Önceki metin"
+   ],
+   "tasma": [],
+   "sw": 0,
+   "kesik": [],
+   "hata": [],
+   "popup": [
+    {
+     "tetik": "Menu",
+     "tr": [],
+     "tasma": []
+    }
+   ]
+  },
+  {
+   "url": "#/yasal/gizlilik",
+   "kip": "uye",
+   "hal": "",
+   "ekran": "yasal",
+   "son": "#/yasal/gizlilik",
+   "dil": "en",
+   "tr": [
+    {
+     "m": "Sürüm 1.1 · Son güncelleme 11 Kasım 2026",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "12 başlık",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Önceki metin",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Sonraki metin",
+     "tur": "metin",
+     "gorunur": true
+    }
+   ],
+   "eksik": [
+    "Sürüm 1.1 · Son güncelleme 11 Kasım 2026",
+    "12 başlık",
+    "Önceki metin",
+    "Sonraki metin"
+   ],
+   "tasma": [],
+   "sw": 0,
+   "kesik": [],
+   "hata": [],
+   "popup": [
+    {
+     "tetik": "Menu",
+     "tr": [],
+     "tasma": []
+    }
+   ]
+  },
+  {
+   "url": "#/yasal/kullanim-kosullari",
+   "kip": "uye",
+   "hal": "",
+   "ekran": "yasal",
+   "son": "#/yasal/kullanim-kosullari",
+   "dil": "en",
+   "tr": [
+    {
+     "m": "Sürüm 1.1 · Son güncelleme 11 Kasım 2026",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "16 başlık",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Sonraki metin",
+     "tur": "metin",
+     "gorunur": true
+    }
+   ],
+   "eksik": [
+    "Sürüm 1.1 · Son güncelleme 11 Kasım 2026",
+    "16 başlık",
+    "Sonraki metin"
+   ],
+   "tasma": [],
+   "sw": 0,
+   "kesik": [],
+   "hata": [],
+   "popup": [
+    {
+     "tetik": "Menu",
+     "tr": [],
+     "tasma": []
+    }
+   ]
+  },
+  {
+   "url": "#/yasal/kvkk",
+   "kip": "misafir",
+   "hal": "",
+   "ekran": "yasal",
+   "son": "#/yasal/kvkk",
+   "dil": "en",
+   "tr": [
+    {
+     "m": "Sürüm 1.1 · Son güncelleme 11 Kasım 2026",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "10 başlık",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Önceki metin",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Sonraki metin",
+     "tur": "metin",
+     "gorunur": true
+    }
+   ],
+   "eksik": [
+    "Sürüm 1.1 · Son güncelleme 11 Kasım 2026",
+    "10 başlık",
+    "Önceki metin",
+    "Sonraki metin"
+   ],
+   "tasma": [],
+   "sw": 0,
+   "kesik": [],
+   "hata": [],
+   "popup": []
+  },
+  {
+   "url": "#/yasal/kvkk",
+   "kip": "uye",
+   "hal": "",
+   "ekran": "yasal",
+   "son": "#/yasal/kvkk",
+   "dil": "en",
+   "tr": [
+    {
+     "m": "Sürüm 1.1 · Son güncelleme 11 Kasım 2026",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "10 başlık",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Önceki metin",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Sonraki metin",
+     "tur": "metin",
+     "gorunur": true
+    }
+   ],
+   "eksik": [
+    "Sürüm 1.1 · Son güncelleme 11 Kasım 2026",
+    "10 başlık",
+    "Önceki metin",
+    "Sonraki metin"
+   ],
+   "tasma": [],
+   "sw": 0,
+   "kesik": [],
+   "hata": [],
+   "popup": [
+    {
+     "tetik": "Menu",
+     "tr": [],
+     "tasma": []
+    }
+   ]
+  },
+  {
+   "url": "#/yasal/kvkk?hal=bos",
+   "kip": "uye",
+   "hal": "bos",
+   "ekran": "yasal",
+   "son": "#/yasal/kvkk?hal=bos",
+   "dil": "en",
+   "tr": [
+    {
+     "m": "Metin henüz yayımlanmadı",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Metin yayımlandığında burada okunabilecek.",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Yayımlanan bütün metinler",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Yasal Metinler sayfasında.",
+     "tur": "metin",
+     "gorunur": true
+    }
+   ],
+   "eksik": [
+    "Metin henüz yayımlanmadı",
+    "Metin yayımlandığında burada okunabilecek. **Yayımlanan bütün metinler** Yasal Metinler sayfasında."
+   ],
+   "tasma": [],
+   "sw": 0,
+   "kesik": [],
+   "hata": [],
+   "popup": []
+  },
+  {
+   "url": "#/yasal/kvkk?hal=cevrimdisi",
+   "kip": "uye",
+   "hal": "cevrimdisi",
+   "ekran": "yasal",
+   "son": "#/yasal/kvkk?hal=cevrimdisi",
+   "dil": "en",
+   "tr": [
+    {
+     "m": "Sürüm 1.1 · Son güncelleme 11 Kasım 2026",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "10 başlık",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Önceki metin",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Sonraki metin",
+     "tur": "metin",
+     "gorunur": true
+    }
+   ],
+   "eksik": [
+    "Sürüm 1.1 · Son güncelleme 11 Kasım 2026",
+    "10 başlık",
+    "Önceki metin",
+    "Sonraki metin"
+   ],
+   "tasma": [],
+   "sw": 0,
+   "kesik": [],
+   "hata": [],
+   "popup": []
+  },
+  {
+   "url": "#/yasal/saglik-verisi",
+   "kip": "uye",
+   "hal": "",
+   "ekran": "yasal",
+   "son": "#/yasal/saglik-verisi",
+   "dil": "en",
+   "tr": [
+    {
+     "m": "Sürüm 1.4 · Son güncelleme 11 Kasım 2026",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "12 başlık",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Önceki metin",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Sonraki metin",
+     "tur": "metin",
+     "gorunur": true
+    }
+   ],
+   "eksik": [
+    "Sürüm 1.4 · Son güncelleme 11 Kasım 2026",
+    "12 başlık",
+    "Önceki metin",
+    "Sonraki metin"
+   ],
+   "tasma": [],
+   "sw": 0,
+   "kesik": [],
+   "hata": [],
+   "popup": [
+    {
+     "tetik": "Menu",
+     "tr": [],
+     "tasma": []
+    }
+   ]
+  },
+  {
+   "url": "#/yasal/tibbi-sorumluluk-reddi",
+   "kip": "uye",
+   "hal": "",
+   "ekran": "yasal",
+   "son": "#/yasal/tibbi-sorumluluk-reddi",
+   "dil": "en",
+   "tr": [
+    {
+     "m": "Sürüm 1.0 · Son güncelleme 28 Ekim 2026",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "13 başlık",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Önceki metin",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Sonraki metin",
+     "tur": "metin",
+     "gorunur": true
+    }
+   ],
+   "eksik": [
+    "Sürüm 1.0 · Son güncelleme 28 Ekim 2026",
+    "13 başlık",
+    "Önceki metin",
+    "Sonraki metin"
+   ],
+   "tasma": [],
+   "sw": 0,
+   "kesik": [],
+   "hata": [],
+   "popup": [
+    {
+     "tetik": "Menu",
+     "tr": [],
+     "tasma": []
+    }
+   ]
+  }
+ ],
+ "trTum": {
+  "Metin henüz yayımlanmadı": [
+   "uye #/yasal?hal=bos",
+   "uye #/yasal/kvkk?hal=bos"
+  ],
+  "Metin yayımlandığında burada okunabilecek.": [
+   "uye #/yasal?hal=bos",
+   "uye #/yasal/kvkk?hal=bos"
+  ],
+  "Yayımlanan bütün metinler": [
+   "uye #/yasal?hal=bos",
+   "uye #/yasal/kvkk?hal=bos"
+  ],
+  "Yasal Metinler sayfasında.": [
+   "uye #/yasal?hal=bos",
+   "uye #/yasal/kvkk?hal=bos"
+  ],
+  "Sürüm 1.1 · 11 Kasım 2026": [
+   "uye #/yasal?hal=cevrimdisi",
+   "uye #/yasal",
+   "misafir #/yasal"
+  ],
+  "Sürüm 1.0 · 28 Ekim 2026": [
+   "uye #/yasal?hal=cevrimdisi",
+   "uye #/yasal",
+   "misafir #/yasal"
+  ],
+  "Sürüm 1.0 · 19 Ağustos 2026": [
+   "uye #/yasal?hal=cevrimdisi",
+   "uye #/yasal",
+   "misafir #/yasal"
+  ],
+  "Sürüm 1.4 · 11 Kasım 2026": [
+   "uye #/yasal?hal=cevrimdisi",
+   "uye #/yasal",
+   "misafir #/yasal"
+  ],
+  "Sürüm 1.0 · 14 Eylül 2026": [
+   "uye #/yasal?hal=cevrimdisi",
+   "uye #/yasal",
+   "misafir #/yasal"
+  ],
+  "Metin ara": [
+   "uye #/yasal?hal=cevrimdisi",
+   "uye #/yasal",
+   "misafir #/yasal"
+  ],
+  "Sürüm 1.1 · Son güncelleme 11 Kasım 2026": [
+   "uye #/yasal/kvkk",
+   "uye #/yasal/kvkk?hal=cevrimdisi",
+   "misafir #/yasal/kvkk",
+   "uye #/yasal/kullanim-kosullari",
+   "uye #/yasal/gizlilik"
+  ],
+  "10 başlık": [
+   "uye #/yasal/kvkk",
+   "uye #/yasal/kvkk?hal=cevrimdisi",
+   "misafir #/yasal/kvkk",
+   "uye #/yasal/diyetisyen-dogrulama"
+  ],
+  "Önceki metin": [
+   "uye #/yasal/kvkk",
+   "uye #/yasal/kvkk?hal=cevrimdisi",
+   "misafir #/yasal/kvkk",
+   "uye #/yasal/tibbi-sorumluluk-reddi",
+   "uye #/yasal/saglik-verisi",
+   "uye #/yasal/gizlilik",
+   "uye #/yasal/diyetisyen-dogrulama",
+   "uye #/yasal/cerez"
+  ],
+  "Sonraki metin": [
+   "uye #/yasal/kvkk",
+   "uye #/yasal/kvkk?hal=cevrimdisi",
+   "misafir #/yasal/kvkk",
+   "uye #/yasal/tibbi-sorumluluk-reddi",
+   "uye #/yasal/kullanim-kosullari",
+   "uye #/yasal/saglik-verisi",
+   "uye #/yasal/gizlilik",
+   "uye #/yasal/cerez"
+  ],
+  "Bu bölüm": [
+   "uye #/yasal?hal=kilitli"
+  ],
+  "üyelikte. Pro planları henüz satışa açılmadı; bugün Pro için ödeme alınmıyor.": [
+   "uye #/yasal?hal=kilitli"
+  ],
+  "Fiyatlar örnektir; Pro ve Pro Max için tutar henüz belirlenmedi.": [
+   "uye #/yasal?hal=kilitli"
+  ],
+  "Gelişmiş programlar": [
+   "uye #/yasal?hal=kilitli"
+  ],
+  "Kişisel beslenme planı ve PDF çıktısı": [
+   "uye #/yasal?hal=kilitli"
+  ],
+  "Gelişmiş menü planlama": [
+   "uye #/yasal?hal=kilitli"
+  ],
+  "Sınırsız kayıt geçmişi": [
+   "uye #/yasal?hal=kilitli"
+  ],
+  "Sağlık dosyası: belge, tahlil ve dışa aktarım": [
+   "uye #/yasal?hal=kilitli"
+  ],
+  "Sürüm 1.0 · Son güncelleme 28 Ekim 2026": [
+   "uye #/yasal/tibbi-sorumluluk-reddi",
+   "uye #/yasal/diyetisyen-dogrulama",
+   "uye #/yasal/cerez"
+  ],
+  "13 başlık": [
+   "uye #/yasal/tibbi-sorumluluk-reddi"
+  ],
+  "16 başlık": [
+   "uye #/yasal/kullanim-kosullari"
+  ],
+  "Sürüm 1.4 · Son güncelleme 11 Kasım 2026": [
+   "uye #/yasal/saglik-verisi"
+  ],
+  "12 başlık": [
+   "uye #/yasal/saglik-verisi",
+   "uye #/yasal/gizlilik"
+  ],
+  "8 başlık": [
+   "uye #/yasal/cerez"
+  ]
+ },
+ "eksikTum": {
+  "Metin henüz yayımlanmadı": [
+   "uye #/yasal?hal=bos",
+   "uye #/yasal/kvkk?hal=bos"
+  ],
+  "Metin yayımlandığında burada okunabilecek. **Yayımlanan bütün metinler** Yasal Metinler sayfasında.": [
+   "uye #/yasal?hal=bos",
+   "uye #/yasal/kvkk?hal=bos"
+  ],
+  "Sürüm 1.1 · 11 Kasım 2026": [
+   "uye #/yasal?hal=cevrimdisi",
+   "uye #/yasal",
+   "misafir #/yasal"
+  ],
+  "Sürüm 1.0 · 28 Ekim 2026": [
+   "uye #/yasal?hal=cevrimdisi",
+   "uye #/yasal",
+   "misafir #/yasal"
+  ],
+  "Sürüm 1.0 · 19 Ağustos 2026": [
+   "uye #/yasal?hal=cevrimdisi",
+   "uye #/yasal",
+   "misafir #/yasal"
+  ],
+  "Sürüm 1.4 · 11 Kasım 2026": [
+   "uye #/yasal?hal=cevrimdisi",
+   "uye #/yasal",
+   "misafir #/yasal"
+  ],
+  "Sürüm 1.0 · 14 Eylül 2026": [
+   "uye #/yasal?hal=cevrimdisi",
+   "uye #/yasal",
+   "misafir #/yasal"
+  ],
+  "Metin ara": [
+   "uye #/yasal?hal=cevrimdisi",
+   "uye #/yasal",
+   "misafir #/yasal"
+  ],
+  "Sürüm 1.1 · Son güncelleme 11 Kasım 2026": [
+   "uye #/yasal/kvkk",
+   "uye #/yasal/kvkk?hal=cevrimdisi",
+   "misafir #/yasal/kvkk",
+   "uye #/yasal/kullanim-kosullari",
+   "uye #/yasal/gizlilik"
+  ],
+  "10 başlık": [
+   "uye #/yasal/kvkk",
+   "uye #/yasal/kvkk?hal=cevrimdisi",
+   "misafir #/yasal/kvkk",
+   "uye #/yasal/diyetisyen-dogrulama"
+  ],
+  "Önceki metin": [
+   "uye #/yasal/kvkk",
+   "uye #/yasal/kvkk?hal=cevrimdisi",
+   "misafir #/yasal/kvkk",
+   "uye #/yasal/tibbi-sorumluluk-reddi",
+   "uye #/yasal/saglik-verisi",
+   "uye #/yasal/gizlilik",
+   "uye #/yasal/diyetisyen-dogrulama",
+   "uye #/yasal/cerez"
+  ],
+  "Sonraki metin": [
+   "uye #/yasal/kvkk",
+   "uye #/yasal/kvkk?hal=cevrimdisi",
+   "misafir #/yasal/kvkk",
+   "uye #/yasal/tibbi-sorumluluk-reddi",
+   "uye #/yasal/kullanim-kosullari",
+   "uye #/yasal/saglik-verisi",
+   "uye #/yasal/gizlilik",
+   "uye #/yasal/cerez"
+  ],
+  "Bu bölüm **Pro** üyelikte. Pro planları henüz satışa açılmadı; bugün Pro için ödeme alınmıyor.": [
+   "uye #/yasal?hal=kilitli"
+  ],
+  "Fiyatlar örnektir; Pro ve Pro Max için tutar henüz belirlenmedi.": [
+   "uye #/yasal?hal=kilitli"
+  ],
+  "Gelişmiş programlar": [
+   "uye #/yasal?hal=kilitli"
+  ],
+  "Kişisel beslenme planı ve PDF çıktısı": [
+   "uye #/yasal?hal=kilitli"
+  ],
+  "Gelişmiş menü planlama": [
+   "uye #/yasal?hal=kilitli"
+  ],
+  "Sınırsız kayıt geçmişi": [
+   "uye #/yasal?hal=kilitli"
+  ],
+  "Sağlık dosyası: belge, tahlil ve dışa aktarım": [
+   "uye #/yasal?hal=kilitli"
+  ],
+  "Sürüm 1.0 · Son güncelleme 28 Ekim 2026": [
+   "uye #/yasal/tibbi-sorumluluk-reddi",
+   "uye #/yasal/diyetisyen-dogrulama",
+   "uye #/yasal/cerez"
+  ],
+  "13 başlık": [
+   "uye #/yasal/tibbi-sorumluluk-reddi"
+  ],
+  "16 başlık": [
+   "uye #/yasal/kullanim-kosullari"
+  ],
+  "Sürüm 1.4 · Son güncelleme 11 Kasım 2026": [
+   "uye #/yasal/saglik-verisi"
+  ],
+  "12 başlık": [
+   "uye #/yasal/saglik-verisi",
+   "uye #/yasal/gizlilik"
+  ],
+  "8 başlık": [
+   "uye #/yasal/cerez"
+  ]
+ }
+}

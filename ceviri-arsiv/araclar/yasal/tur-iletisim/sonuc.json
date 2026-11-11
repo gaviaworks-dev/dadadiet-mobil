@@ -1,0 +1,289 @@
+{
+ "ozet": {
+  "tarih": "2026-11-11T13:36:42.489Z",
+  "genislik": 390,
+  "enjekte": false,
+  "sayfa": 7,
+  "rota": 1,
+  "rotaToplam": 95,
+  "trKalan": 10,
+  "trGorunur": 10,
+  "eksik": 9,
+  "tasmaSayfa": 0,
+  "hataSayfa": 0,
+  "dilEnDegil": []
+ },
+ "sayfalar": [
+  {
+   "url": "#/iletisim",
+   "kip": "misafir",
+   "hal": "",
+   "ekran": "kurumsal",
+   "son": "#/iletisim",
+   "dil": "en",
+   "tr": [
+    {
+     "m": "(isteğe bağlı)",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "KVKK Aydınlatma Metni’ni oku",
+     "tur": "metin",
+     "gorunur": true
+    }
+   ],
+   "eksik": [
+    "(isteğe bağlı)",
+    "KVKK Aydınlatma Metni’ni oku"
+   ],
+   "tasma": [],
+   "sw": 0,
+   "kesik": [],
+   "hata": [],
+   "popup": []
+  },
+  {
+   "url": "#/iletisim",
+   "kip": "uye",
+   "hal": "",
+   "ekran": "kurumsal",
+   "son": "#/iletisim",
+   "dil": "en",
+   "tr": [
+    {
+     "m": "(isteğe bağlı)",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "KVKK Aydınlatma Metni’ni oku",
+     "tur": "metin",
+     "gorunur": true
+    }
+   ],
+   "eksik": [
+    "(isteğe bağlı)",
+    "KVKK Aydınlatma Metni’ni oku"
+   ],
+   "tasma": [],
+   "sw": 0,
+   "kesik": [],
+   "hata": [],
+   "popup": [
+    {
+     "tetik": "Menu",
+     "tr": [],
+     "tasma": []
+    }
+   ]
+  },
+  {
+   "url": "#/iletisim?hal=cevrimdisi",
+   "kip": "uye",
+   "hal": "cevrimdisi",
+   "ekran": "kurumsal",
+   "son": "#/iletisim?hal=cevrimdisi",
+   "dil": "en",
+   "tr": [
+    {
+     "m": "(isteğe bağlı)",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "KVKK Aydınlatma Metni’ni oku",
+     "tur": "metin",
+     "gorunur": true
+    }
+   ],
+   "eksik": [
+    "(isteğe bağlı)",
+    "KVKK Aydınlatma Metni’ni oku"
+   ],
+   "tasma": [],
+   "sw": 0,
+   "kesik": [],
+   "hata": [],
+   "popup": []
+  },
+  {
+   "url": "#/iletisim?hal=giris",
+   "kip": "uye",
+   "hal": "giris",
+   "ekran": "kurumsal",
+   "son": "#/iletisim?hal=giris",
+   "dil": "en",
+   "tr": [],
+   "eksik": [],
+   "tasma": [],
+   "sw": 0,
+   "kesik": [],
+   "hata": [],
+   "popup": []
+  },
+  {
+   "url": "#/iletisim?hal=hata",
+   "kip": "uye",
+   "hal": "hata",
+   "ekran": "kurumsal",
+   "son": "#/iletisim?hal=hata",
+   "dil": "en",
+   "tr": [],
+   "eksik": [],
+   "tasma": [],
+   "sw": 0,
+   "kesik": [],
+   "hata": [],
+   "popup": []
+  },
+  {
+   "url": "#/iletisim?hal=kilitli",
+   "kip": "uye",
+   "hal": "kilitli",
+   "ekran": "kurumsal",
+   "son": "#/iletisim?hal=kilitli",
+   "dil": "en",
+   "tr": [
+    {
+     "m": "Bu bölüm",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "üyelikte. Pro planları henüz satışa açılmadı; bugün Pro için ödeme alınmıyor.",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Fiyatlar örnektir; Pro ve Pro Max için tutar henüz belirlenmedi.",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Gelişmiş programlar",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Kişisel beslenme planı ve PDF çıktısı",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Gelişmiş menü planlama",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Sınırsız kayıt geçmişi",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Sağlık dosyası: belge, tahlil ve dışa aktarım",
+     "tur": "metin",
+     "gorunur": true
+    }
+   ],
+   "eksik": [
+    "Bu bölüm **Pro** üyelikte. Pro planları henüz satışa açılmadı; bugün Pro için ödeme alınmıyor.",
+    "Fiyatlar örnektir; Pro ve Pro Max için tutar henüz belirlenmedi.",
+    "Gelişmiş programlar",
+    "Kişisel beslenme planı ve PDF çıktısı",
+    "Gelişmiş menü planlama",
+    "Sınırsız kayıt geçmişi",
+    "Sağlık dosyası: belge, tahlil ve dışa aktarım"
+   ],
+   "tasma": [],
+   "sw": 0,
+   "kesik": [],
+   "hata": [],
+   "popup": []
+  },
+  {
+   "url": "#/iletisim?hal=yukleniyor",
+   "kip": "uye",
+   "hal": "yukleniyor",
+   "ekran": "kurumsal",
+   "son": "#/iletisim?hal=yukleniyor",
+   "dil": "en",
+   "tr": [],
+   "eksik": [],
+   "tasma": [],
+   "sw": 0,
+   "kesik": [],
+   "hata": [],
+   "popup": []
+  }
+ ],
+ "trTum": {
+  "(isteğe bağlı)": [
+   "uye #/iletisim?hal=cevrimdisi",
+   "misafir #/iletisim",
+   "uye #/iletisim"
+  ],
+  "KVKK Aydınlatma Metni’ni oku": [
+   "uye #/iletisim?hal=cevrimdisi",
+   "misafir #/iletisim",
+   "uye #/iletisim"
+  ],
+  "Bu bölüm": [
+   "uye #/iletisim?hal=kilitli"
+  ],
+  "üyelikte. Pro planları henüz satışa açılmadı; bugün Pro için ödeme alınmıyor.": [
+   "uye #/iletisim?hal=kilitli"
+  ],
+  "Fiyatlar örnektir; Pro ve Pro Max için tutar henüz belirlenmedi.": [
+   "uye #/iletisim?hal=kilitli"
+  ],
+  "Gelişmiş programlar": [
+   "uye #/iletisim?hal=kilitli"
+  ],
+  "Kişisel beslenme planı ve PDF çıktısı": [
+   "uye #/iletisim?hal=kilitli"
+  ],
+  "Gelişmiş menü planlama": [
+   "uye #/iletisim?hal=kilitli"
+  ],
+  "Sınırsız kayıt geçmişi": [
+   "uye #/iletisim?hal=kilitli"
+  ],
+  "Sağlık dosyası: belge, tahlil ve dışa aktarım": [
+   "uye #/iletisim?hal=kilitli"
+  ]
+ },
+ "eksikTum": {
+  "(isteğe bağlı)": [
+   "uye #/iletisim?hal=cevrimdisi",
+   "misafir #/iletisim",
+   "uye #/iletisim"
+  ],
+  "KVKK Aydınlatma Metni’ni oku": [
+   "uye #/iletisim?hal=cevrimdisi",
+   "misafir #/iletisim",
+   "uye #/iletisim"
+  ],
+  "Bu bölüm **Pro** üyelikte. Pro planları henüz satışa açılmadı; bugün Pro için ödeme alınmıyor.": [
+   "uye #/iletisim?hal=kilitli"
+  ],
+  "Fiyatlar örnektir; Pro ve Pro Max için tutar henüz belirlenmedi.": [
+   "uye #/iletisim?hal=kilitli"
+  ],
+  "Gelişmiş programlar": [
+   "uye #/iletisim?hal=kilitli"
+  ],
+  "Kişisel beslenme planı ve PDF çıktısı": [
+   "uye #/iletisim?hal=kilitli"
+  ],
+  "Gelişmiş menü planlama": [
+   "uye #/iletisim?hal=kilitli"
+  ],
+  "Sınırsız kayıt geçmişi": [
+   "uye #/iletisim?hal=kilitli"
+  ],
+  "Sağlık dosyası: belge, tahlil ve dışa aktarım": [
+   "uye #/iletisim?hal=kilitli"
+  ]
+ }
+}

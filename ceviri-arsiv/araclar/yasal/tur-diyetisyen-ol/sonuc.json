@@ -1,0 +1,413 @@
+{
+ "ozet": {
+  "tarih": "2026-11-11T13:37:06.347Z",
+  "genislik": 390,
+  "enjekte": false,
+  "sayfa": 7,
+  "rota": 1,
+  "rotaToplam": 95,
+  "trKalan": 15,
+  "trGorunur": 15,
+  "eksik": 12,
+  "tasmaSayfa": 0,
+  "hataSayfa": 0,
+  "dilEnDegil": []
+ },
+ "sayfalar": [
+  {
+   "url": "#/diyetisyen-ol",
+   "kip": "misafir",
+   "hal": "",
+   "ekran": "kurumsal",
+   "son": "#/diyetisyen-ol",
+   "dil": "en",
+   "tr": [
+    {
+     "m": "Cinsiyet (isteğe bağlı)",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Görüşme dilleri (isteğe bağlı)",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Sertifikalar (isteğe bağlı)",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Hizmet ve ücret notu (isteğe bağlı)",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "KVKK Aydınlatma Metni’ni oku",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Yaklaşımını ve danışanlarına nasıl yardımcı olduğunu anlat; profilinde gösterilir.",
+     "tur": "placeholder",
+     "gorunur": true
+    },
+    {
+     "m": "Paketlerini ve ücret aralığını kısaca belirt; onay sonrası panelden detaylandırırsın.",
+     "tur": "placeholder",
+     "gorunur": true
+    }
+   ],
+   "eksik": [
+    "Cinsiyet (isteğe bağlı)",
+    "Görüşme dilleri (isteğe bağlı)",
+    "Sertifikalar (isteğe bağlı)",
+    "Hizmet ve ücret notu (isteğe bağlı)",
+    "KVKK Aydınlatma Metni’ni oku"
+   ],
+   "tasma": [],
+   "sw": 0,
+   "kesik": [],
+   "hata": [],
+   "popup": []
+  },
+  {
+   "url": "#/diyetisyen-ol",
+   "kip": "uye",
+   "hal": "",
+   "ekran": "kurumsal",
+   "son": "#/diyetisyen-ol",
+   "dil": "en",
+   "tr": [
+    {
+     "m": "Cinsiyet (isteğe bağlı)",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Görüşme dilleri (isteğe bağlı)",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Sertifikalar (isteğe bağlı)",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Hizmet ve ücret notu (isteğe bağlı)",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "KVKK Aydınlatma Metni’ni oku",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Yaklaşımını ve danışanlarına nasıl yardımcı olduğunu anlat; profilinde gösterilir.",
+     "tur": "placeholder",
+     "gorunur": true
+    },
+    {
+     "m": "Paketlerini ve ücret aralığını kısaca belirt; onay sonrası panelden detaylandırırsın.",
+     "tur": "placeholder",
+     "gorunur": true
+    }
+   ],
+   "eksik": [
+    "Cinsiyet (isteğe bağlı)",
+    "Görüşme dilleri (isteğe bağlı)",
+    "Sertifikalar (isteğe bağlı)",
+    "Hizmet ve ücret notu (isteğe bağlı)",
+    "KVKK Aydınlatma Metni’ni oku"
+   ],
+   "tasma": [],
+   "sw": 0,
+   "kesik": [],
+   "hata": [],
+   "popup": [
+    {
+     "tetik": "Menu",
+     "tr": [],
+     "tasma": []
+    }
+   ]
+  },
+  {
+   "url": "#/diyetisyen-ol?hal=cevrimdisi",
+   "kip": "uye",
+   "hal": "cevrimdisi",
+   "ekran": "kurumsal",
+   "son": "#/diyetisyen-ol?hal=cevrimdisi",
+   "dil": "en",
+   "tr": [
+    {
+     "m": "Cinsiyet (isteğe bağlı)",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Görüşme dilleri (isteğe bağlı)",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Sertifikalar (isteğe bağlı)",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Hizmet ve ücret notu (isteğe bağlı)",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "KVKK Aydınlatma Metni’ni oku",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Yaklaşımını ve danışanlarına nasıl yardımcı olduğunu anlat; profilinde gösterilir.",
+     "tur": "placeholder",
+     "gorunur": true
+    },
+    {
+     "m": "Paketlerini ve ücret aralığını kısaca belirt; onay sonrası panelden detaylandırırsın.",
+     "tur": "placeholder",
+     "gorunur": true
+    }
+   ],
+   "eksik": [
+    "Cinsiyet (isteğe bağlı)",
+    "Görüşme dilleri (isteğe bağlı)",
+    "Sertifikalar (isteğe bağlı)",
+    "Hizmet ve ücret notu (isteğe bağlı)",
+    "KVKK Aydınlatma Metni’ni oku"
+   ],
+   "tasma": [],
+   "sw": 0,
+   "kesik": [],
+   "hata": [],
+   "popup": []
+  },
+  {
+   "url": "#/diyetisyen-ol?hal=giris",
+   "kip": "uye",
+   "hal": "giris",
+   "ekran": "kurumsal",
+   "son": "#/diyetisyen-ol?hal=giris",
+   "dil": "en",
+   "tr": [],
+   "eksik": [],
+   "tasma": [],
+   "sw": 0,
+   "kesik": [],
+   "hata": [],
+   "popup": []
+  },
+  {
+   "url": "#/diyetisyen-ol?hal=hata",
+   "kip": "uye",
+   "hal": "hata",
+   "ekran": "kurumsal",
+   "son": "#/diyetisyen-ol?hal=hata",
+   "dil": "en",
+   "tr": [],
+   "eksik": [],
+   "tasma": [],
+   "sw": 0,
+   "kesik": [],
+   "hata": [],
+   "popup": []
+  },
+  {
+   "url": "#/diyetisyen-ol?hal=kilitli",
+   "kip": "uye",
+   "hal": "kilitli",
+   "ekran": "kurumsal",
+   "son": "#/diyetisyen-ol?hal=kilitli",
+   "dil": "en",
+   "tr": [
+    {
+     "m": "Bu bölüm",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "üyelikte. Pro planları henüz satışa açılmadı; bugün Pro için ödeme alınmıyor.",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Fiyatlar örnektir; Pro ve Pro Max için tutar henüz belirlenmedi.",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Gelişmiş programlar",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Kişisel beslenme planı ve PDF çıktısı",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Gelişmiş menü planlama",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Sınırsız kayıt geçmişi",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Sağlık dosyası: belge, tahlil ve dışa aktarım",
+     "tur": "metin",
+     "gorunur": true
+    }
+   ],
+   "eksik": [
+    "Bu bölüm **Pro** üyelikte. Pro planları henüz satışa açılmadı; bugün Pro için ödeme alınmıyor.",
+    "Fiyatlar örnektir; Pro ve Pro Max için tutar henüz belirlenmedi.",
+    "Gelişmiş programlar",
+    "Kişisel beslenme planı ve PDF çıktısı",
+    "Gelişmiş menü planlama",
+    "Sınırsız kayıt geçmişi",
+    "Sağlık dosyası: belge, tahlil ve dışa aktarım"
+   ],
+   "tasma": [],
+   "sw": 0,
+   "kesik": [],
+   "hata": [],
+   "popup": []
+  },
+  {
+   "url": "#/diyetisyen-ol?hal=yukleniyor",
+   "kip": "uye",
+   "hal": "yukleniyor",
+   "ekran": "kurumsal",
+   "son": "#/diyetisyen-ol?hal=yukleniyor",
+   "dil": "en",
+   "tr": [],
+   "eksik": [],
+   "tasma": [],
+   "sw": 0,
+   "kesik": [],
+   "hata": [],
+   "popup": []
+  }
+ ],
+ "trTum": {
+  "Cinsiyet (isteğe bağlı)": [
+   "uye #/diyetisyen-ol?hal=cevrimdisi",
+   "misafir #/diyetisyen-ol",
+   "uye #/diyetisyen-ol"
+  ],
+  "Görüşme dilleri (isteğe bağlı)": [
+   "uye #/diyetisyen-ol?hal=cevrimdisi",
+   "misafir #/diyetisyen-ol",
+   "uye #/diyetisyen-ol"
+  ],
+  "Sertifikalar (isteğe bağlı)": [
+   "uye #/diyetisyen-ol?hal=cevrimdisi",
+   "misafir #/diyetisyen-ol",
+   "uye #/diyetisyen-ol"
+  ],
+  "Hizmet ve ücret notu (isteğe bağlı)": [
+   "uye #/diyetisyen-ol?hal=cevrimdisi",
+   "misafir #/diyetisyen-ol",
+   "uye #/diyetisyen-ol"
+  ],
+  "KVKK Aydınlatma Metni’ni oku": [
+   "uye #/diyetisyen-ol?hal=cevrimdisi",
+   "misafir #/diyetisyen-ol",
+   "uye #/diyetisyen-ol"
+  ],
+  "Yaklaşımını ve danışanlarına nasıl yardımcı olduğunu anlat; profilinde gösterilir.": [
+   "uye #/diyetisyen-ol?hal=cevrimdisi",
+   "misafir #/diyetisyen-ol",
+   "uye #/diyetisyen-ol"
+  ],
+  "Paketlerini ve ücret aralığını kısaca belirt; onay sonrası panelden detaylandırırsın.": [
+   "uye #/diyetisyen-ol?hal=cevrimdisi",
+   "misafir #/diyetisyen-ol",
+   "uye #/diyetisyen-ol"
+  ],
+  "Bu bölüm": [
+   "uye #/diyetisyen-ol?hal=kilitli"
+  ],
+  "üyelikte. Pro planları henüz satışa açılmadı; bugün Pro için ödeme alınmıyor.": [
+   "uye #/diyetisyen-ol?hal=kilitli"
+  ],
+  "Fiyatlar örnektir; Pro ve Pro Max için tutar henüz belirlenmedi.": [
+   "uye #/diyetisyen-ol?hal=kilitli"
+  ],
+  "Gelişmiş programlar": [
+   "uye #/diyetisyen-ol?hal=kilitli"
+  ],
+  "Kişisel beslenme planı ve PDF çıktısı": [
+   "uye #/diyetisyen-ol?hal=kilitli"
+  ],
+  "Gelişmiş menü planlama": [
+   "uye #/diyetisyen-ol?hal=kilitli"
+  ],
+  "Sınırsız kayıt geçmişi": [
+   "uye #/diyetisyen-ol?hal=kilitli"
+  ],
+  "Sağlık dosyası: belge, tahlil ve dışa aktarım": [
+   "uye #/diyetisyen-ol?hal=kilitli"
+  ]
+ },
+ "eksikTum": {
+  "Cinsiyet (isteğe bağlı)": [
+   "uye #/diyetisyen-ol?hal=cevrimdisi",
+   "misafir #/diyetisyen-ol",
+   "uye #/diyetisyen-ol"
+  ],
+  "Görüşme dilleri (isteğe bağlı)": [
+   "uye #/diyetisyen-ol?hal=cevrimdisi",
+   "misafir #/diyetisyen-ol",
+   "uye #/diyetisyen-ol"
+  ],
+  "Sertifikalar (isteğe bağlı)": [
+   "uye #/diyetisyen-ol?hal=cevrimdisi",
+   "misafir #/diyetisyen-ol",
+   "uye #/diyetisyen-ol"
+  ],
+  "Hizmet ve ücret notu (isteğe bağlı)": [
+   "uye #/diyetisyen-ol?hal=cevrimdisi",
+   "misafir #/diyetisyen-ol",
+   "uye #/diyetisyen-ol"
+  ],
+  "KVKK Aydınlatma Metni’ni oku": [
+   "uye #/diyetisyen-ol?hal=cevrimdisi",
+   "misafir #/diyetisyen-ol",
+   "uye #/diyetisyen-ol"
+  ],
+  "Bu bölüm **Pro** üyelikte. Pro planları henüz satışa açılmadı; bugün Pro için ödeme alınmıyor.": [
+   "uye #/diyetisyen-ol?hal=kilitli"
+  ],
+  "Fiyatlar örnektir; Pro ve Pro Max için tutar henüz belirlenmedi.": [
+   "uye #/diyetisyen-ol?hal=kilitli"
+  ],
+  "Gelişmiş programlar": [
+   "uye #/diyetisyen-ol?hal=kilitli"
+  ],
+  "Kişisel beslenme planı ve PDF çıktısı": [
+   "uye #/diyetisyen-ol?hal=kilitli"
+  ],
+  "Gelişmiş menü planlama": [
+   "uye #/diyetisyen-ol?hal=kilitli"
+  ],
+  "Sınırsız kayıt geçmişi": [
+   "uye #/diyetisyen-ol?hal=kilitli"
+  ],
+  "Sağlık dosyası: belge, tahlil ve dışa aktarım": [
+   "uye #/diyetisyen-ol?hal=kilitli"
+  ]
+ }
+}

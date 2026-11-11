@@ -1,0 +1,317 @@
+{
+ "ozet": {
+  "tarih": "2026-11-11T13:36:46.726Z",
+  "genislik": 390,
+  "enjekte": false,
+  "sayfa": 7,
+  "rota": 1,
+  "rotaToplam": 95,
+  "trKalan": 11,
+  "trGorunur": 11,
+  "eksik": 10,
+  "tasmaSayfa": 0,
+  "hataSayfa": 0,
+  "dilEnDegil": []
+ },
+ "sayfalar": [
+  {
+   "url": "#/kunye",
+   "kip": "misafir",
+   "hal": "",
+   "ekran": "kurumsal",
+   "son": "#/kunye",
+   "dil": "en",
+   "tr": [
+    {
+     "m": "Sürüm 1.0 · 14 Eylül 2026",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "7 başlık",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Başvuru ve talepler için",
+     "tur": "metin",
+     "gorunur": true
+    }
+   ],
+   "eksik": [
+    "Sürüm 1.0 · 14 Eylül 2026",
+    "7 başlık",
+    "Başvuru ve talepler için"
+   ],
+   "tasma": [],
+   "sw": 0,
+   "kesik": [],
+   "hata": [],
+   "popup": []
+  },
+  {
+   "url": "#/kunye",
+   "kip": "uye",
+   "hal": "",
+   "ekran": "kurumsal",
+   "son": "#/kunye",
+   "dil": "en",
+   "tr": [
+    {
+     "m": "Sürüm 1.0 · 14 Eylül 2026",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "7 başlık",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Başvuru ve talepler için",
+     "tur": "metin",
+     "gorunur": true
+    }
+   ],
+   "eksik": [
+    "Sürüm 1.0 · 14 Eylül 2026",
+    "7 başlık",
+    "Başvuru ve talepler için"
+   ],
+   "tasma": [],
+   "sw": 0,
+   "kesik": [],
+   "hata": [],
+   "popup": [
+    {
+     "tetik": "Menu",
+     "tr": [],
+     "tasma": []
+    }
+   ]
+  },
+  {
+   "url": "#/kunye?hal=cevrimdisi",
+   "kip": "uye",
+   "hal": "cevrimdisi",
+   "ekran": "kurumsal",
+   "son": "#/kunye?hal=cevrimdisi",
+   "dil": "en",
+   "tr": [
+    {
+     "m": "Sürüm 1.0 · 14 Eylül 2026",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "7 başlık",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Başvuru ve talepler için",
+     "tur": "metin",
+     "gorunur": true
+    }
+   ],
+   "eksik": [
+    "Sürüm 1.0 · 14 Eylül 2026",
+    "7 başlık",
+    "Başvuru ve talepler için"
+   ],
+   "tasma": [],
+   "sw": 0,
+   "kesik": [],
+   "hata": [],
+   "popup": []
+  },
+  {
+   "url": "#/kunye?hal=giris",
+   "kip": "uye",
+   "hal": "giris",
+   "ekran": "kurumsal",
+   "son": "#/kunye?hal=giris",
+   "dil": "en",
+   "tr": [],
+   "eksik": [],
+   "tasma": [],
+   "sw": 0,
+   "kesik": [],
+   "hata": [],
+   "popup": []
+  },
+  {
+   "url": "#/kunye?hal=hata",
+   "kip": "uye",
+   "hal": "hata",
+   "ekran": "kurumsal",
+   "son": "#/kunye?hal=hata",
+   "dil": "en",
+   "tr": [],
+   "eksik": [],
+   "tasma": [],
+   "sw": 0,
+   "kesik": [],
+   "hata": [],
+   "popup": []
+  },
+  {
+   "url": "#/kunye?hal=kilitli",
+   "kip": "uye",
+   "hal": "kilitli",
+   "ekran": "kurumsal",
+   "son": "#/kunye?hal=kilitli",
+   "dil": "en",
+   "tr": [
+    {
+     "m": "Bu bölüm",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "üyelikte. Pro planları henüz satışa açılmadı; bugün Pro için ödeme alınmıyor.",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Fiyatlar örnektir; Pro ve Pro Max için tutar henüz belirlenmedi.",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Gelişmiş programlar",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Kişisel beslenme planı ve PDF çıktısı",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Gelişmiş menü planlama",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Sınırsız kayıt geçmişi",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Sağlık dosyası: belge, tahlil ve dışa aktarım",
+     "tur": "metin",
+     "gorunur": true
+    }
+   ],
+   "eksik": [
+    "Bu bölüm **Pro** üyelikte. Pro planları henüz satışa açılmadı; bugün Pro için ödeme alınmıyor.",
+    "Fiyatlar örnektir; Pro ve Pro Max için tutar henüz belirlenmedi.",
+    "Gelişmiş programlar",
+    "Kişisel beslenme planı ve PDF çıktısı",
+    "Gelişmiş menü planlama",
+    "Sınırsız kayıt geçmişi",
+    "Sağlık dosyası: belge, tahlil ve dışa aktarım"
+   ],
+   "tasma": [],
+   "sw": 0,
+   "kesik": [],
+   "hata": [],
+   "popup": []
+  },
+  {
+   "url": "#/kunye?hal=yukleniyor",
+   "kip": "uye",
+   "hal": "yukleniyor",
+   "ekran": "kurumsal",
+   "son": "#/kunye?hal=yukleniyor",
+   "dil": "en",
+   "tr": [],
+   "eksik": [],
+   "tasma": [],
+   "sw": 0,
+   "kesik": [],
+   "hata": [],
+   "popup": []
+  }
+ ],
+ "trTum": {
+  "Sürüm 1.0 · 14 Eylül 2026": [
+   "uye #/kunye?hal=cevrimdisi",
+   "uye #/kunye",
+   "misafir #/kunye"
+  ],
+  "7 başlık": [
+   "uye #/kunye?hal=cevrimdisi",
+   "uye #/kunye",
+   "misafir #/kunye"
+  ],
+  "Başvuru ve talepler için": [
+   "uye #/kunye?hal=cevrimdisi",
+   "uye #/kunye",
+   "misafir #/kunye"
+  ],
+  "Bu bölüm": [
+   "uye #/kunye?hal=kilitli"
+  ],
+  "üyelikte. Pro planları henüz satışa açılmadı; bugün Pro için ödeme alınmıyor.": [
+   "uye #/kunye?hal=kilitli"
+  ],
+  "Fiyatlar örnektir; Pro ve Pro Max için tutar henüz belirlenmedi.": [
+   "uye #/kunye?hal=kilitli"
+  ],
+  "Gelişmiş programlar": [
+   "uye #/kunye?hal=kilitli"
+  ],
+  "Kişisel beslenme planı ve PDF çıktısı": [
+   "uye #/kunye?hal=kilitli"
+  ],
+  "Gelişmiş menü planlama": [
+   "uye #/kunye?hal=kilitli"
+  ],
+  "Sınırsız kayıt geçmişi": [
+   "uye #/kunye?hal=kilitli"
+  ],
+  "Sağlık dosyası: belge, tahlil ve dışa aktarım": [
+   "uye #/kunye?hal=kilitli"
+  ]
+ },
+ "eksikTum": {
+  "Sürüm 1.0 · 14 Eylül 2026": [
+   "uye #/kunye?hal=cevrimdisi",
+   "uye #/kunye",
+   "misafir #/kunye"
+  ],
+  "7 başlık": [
+   "uye #/kunye?hal=cevrimdisi",
+   "uye #/kunye",
+   "misafir #/kunye"
+  ],
+  "Başvuru ve talepler için": [
+   "uye #/kunye?hal=cevrimdisi",
+   "uye #/kunye",
+   "misafir #/kunye"
+  ],
+  "Bu bölüm **Pro** üyelikte. Pro planları henüz satışa açılmadı; bugün Pro için ödeme alınmıyor.": [
+   "uye #/kunye?hal=kilitli"
+  ],
+  "Fiyatlar örnektir; Pro ve Pro Max için tutar henüz belirlenmedi.": [
+   "uye #/kunye?hal=kilitli"
+  ],
+  "Gelişmiş programlar": [
+   "uye #/kunye?hal=kilitli"
+  ],
+  "Kişisel beslenme planı ve PDF çıktısı": [
+   "uye #/kunye?hal=kilitli"
+  ],
+  "Gelişmiş menü planlama": [
+   "uye #/kunye?hal=kilitli"
+  ],
+  "Sınırsız kayıt geçmişi": [
+   "uye #/kunye?hal=kilitli"
+  ],
+  "Sağlık dosyası: belge, tahlil ve dışa aktarım": [
+   "uye #/kunye?hal=kilitli"
+  ]
+ }
+}

@@ -1,0 +1,32 @@
+# _cekirdek: görünmeyen adaylar (dd-tokens.js meta/yorum alanları, kod dizgileri). Satır başına bir tam metin.
+Dada Diet mobil kanon
+Uzunluk px (Flutter mantıksal piksel 1:1). Süre ms. Tracking em. Satır yüksekliği çarpan.
+smootherstep 6t^5-15t^4+10t^3
+Beyar kararı: fotoğraf üstü metinde alttan scrim zorunlu
+değer (%60 tavan) docs/47 EK 3 açık konusu
+scrollY / min(48, firstTextTop - headerBottom - 8)
+docs/54 (c)
+bütün geçişler anlık; otomatik geçiş kapalı
+# Parça adaylar: çalışma anındaki tam metin başka bir kalıpla karşılanıyor (iç içe şablon ya da + birleştirme).
+Gilroy
+, günde {} öğün
+{} gün{}
+, seçilemez
+, bugün
+, {} kayıt
+, en geç
+yendiği için kaydı.
+**{} kcal{}**
+**≈ {} kcal**{}
+{}**{} ml**
+Profili gör{}
+{} tümü
+{} seçenek daha {}
+{} {} ml
+{} {} g
+kapanıyor; öğün pencere sonuna çekildi.
+açılıyor; öğün pencere başına çekildi.
+; zincir daha geçe düştüğü için sınıra çekildi.
+;--lx:{}%;--ly:{}%
+Dada Gastro mobilin Dada Diet hali. Nötr, tipografi, boşluk, radius, gölge, overlay ve hareket Gastro tokens.json ile aynıdır; yalnız primary rampası, makro ve Diet'e özgü ek ölçüler ayrıdır. Üretilen dosyalar elle değişmez.
+1 su bardağı {}

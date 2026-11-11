@@ -1,0 +1,317 @@
+{
+ "ozet": {
+  "tarih": "2026-11-11T13:36:54.938Z",
+  "genislik": 390,
+  "enjekte": false,
+  "sayfa": 7,
+  "rota": 1,
+  "rotaToplam": 95,
+  "trKalan": 11,
+  "trGorunur": 11,
+  "eksik": 10,
+  "tasmaSayfa": 0,
+  "hataSayfa": 0,
+  "dilEnDegil": []
+ },
+ "sayfalar": [
+  {
+   "url": "#/bilimsel-kaynaklar",
+   "kip": "misafir",
+   "hal": "",
+   "ekran": "kurumsal",
+   "son": "#/bilimsel-kaynaklar",
+   "dil": "en",
+   "tr": [
+    {
+     "m": "Sürüm 1.0 · 19 Ağustos 2026",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "7 başlık",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Başvuru ve talepler için",
+     "tur": "metin",
+     "gorunur": true
+    }
+   ],
+   "eksik": [
+    "Sürüm 1.0 · 19 Ağustos 2026",
+    "7 başlık",
+    "Başvuru ve talepler için"
+   ],
+   "tasma": [],
+   "sw": 0,
+   "kesik": [],
+   "hata": [],
+   "popup": []
+  },
+  {
+   "url": "#/bilimsel-kaynaklar",
+   "kip": "uye",
+   "hal": "",
+   "ekran": "kurumsal",
+   "son": "#/bilimsel-kaynaklar",
+   "dil": "en",
+   "tr": [
+    {
+     "m": "Sürüm 1.0 · 19 Ağustos 2026",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "7 başlık",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Başvuru ve talepler için",
+     "tur": "metin",
+     "gorunur": true
+    }
+   ],
+   "eksik": [
+    "Sürüm 1.0 · 19 Ağustos 2026",
+    "7 başlık",
+    "Başvuru ve talepler için"
+   ],
+   "tasma": [],
+   "sw": 0,
+   "kesik": [],
+   "hata": [],
+   "popup": [
+    {
+     "tetik": "Menu",
+     "tr": [],
+     "tasma": []
+    }
+   ]
+  },
+  {
+   "url": "#/bilimsel-kaynaklar?hal=cevrimdisi",
+   "kip": "uye",
+   "hal": "cevrimdisi",
+   "ekran": "kurumsal",
+   "son": "#/bilimsel-kaynaklar?hal=cevrimdisi",
+   "dil": "en",
+   "tr": [
+    {
+     "m": "Sürüm 1.0 · 19 Ağustos 2026",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "7 başlık",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Başvuru ve talepler için",
+     "tur": "metin",
+     "gorunur": true
+    }
+   ],
+   "eksik": [
+    "Sürüm 1.0 · 19 Ağustos 2026",
+    "7 başlık",
+    "Başvuru ve talepler için"
+   ],
+   "tasma": [],
+   "sw": 0,
+   "kesik": [],
+   "hata": [],
+   "popup": []
+  },
+  {
+   "url": "#/bilimsel-kaynaklar?hal=giris",
+   "kip": "uye",
+   "hal": "giris",
+   "ekran": "kurumsal",
+   "son": "#/bilimsel-kaynaklar?hal=giris",
+   "dil": "en",
+   "tr": [],
+   "eksik": [],
+   "tasma": [],
+   "sw": 0,
+   "kesik": [],
+   "hata": [],
+   "popup": []
+  },
+  {
+   "url": "#/bilimsel-kaynaklar?hal=hata",
+   "kip": "uye",
+   "hal": "hata",
+   "ekran": "kurumsal",
+   "son": "#/bilimsel-kaynaklar?hal=hata",
+   "dil": "en",
+   "tr": [],
+   "eksik": [],
+   "tasma": [],
+   "sw": 0,
+   "kesik": [],
+   "hata": [],
+   "popup": []
+  },
+  {
+   "url": "#/bilimsel-kaynaklar?hal=kilitli",
+   "kip": "uye",
+   "hal": "kilitli",
+   "ekran": "kurumsal",
+   "son": "#/bilimsel-kaynaklar?hal=kilitli",
+   "dil": "en",
+   "tr": [
+    {
+     "m": "Bu bölüm",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "üyelikte. Pro planları henüz satışa açılmadı; bugün Pro için ödeme alınmıyor.",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Fiyatlar örnektir; Pro ve Pro Max için tutar henüz belirlenmedi.",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Gelişmiş programlar",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Kişisel beslenme planı ve PDF çıktısı",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Gelişmiş menü planlama",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Sınırsız kayıt geçmişi",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Sağlık dosyası: belge, tahlil ve dışa aktarım",
+     "tur": "metin",
+     "gorunur": true
+    }
+   ],
+   "eksik": [
+    "Bu bölüm **Pro** üyelikte. Pro planları henüz satışa açılmadı; bugün Pro için ödeme alınmıyor.",
+    "Fiyatlar örnektir; Pro ve Pro Max için tutar henüz belirlenmedi.",
+    "Gelişmiş programlar",
+    "Kişisel beslenme planı ve PDF çıktısı",
+    "Gelişmiş menü planlama",
+    "Sınırsız kayıt geçmişi",
+    "Sağlık dosyası: belge, tahlil ve dışa aktarım"
+   ],
+   "tasma": [],
+   "sw": 0,
+   "kesik": [],
+   "hata": [],
+   "popup": []
+  },
+  {
+   "url": "#/bilimsel-kaynaklar?hal=yukleniyor",
+   "kip": "uye",
+   "hal": "yukleniyor",
+   "ekran": "kurumsal",
+   "son": "#/bilimsel-kaynaklar?hal=yukleniyor",
+   "dil": "en",
+   "tr": [],
+   "eksik": [],
+   "tasma": [],
+   "sw": 0,
+   "kesik": [],
+   "hata": [],
+   "popup": []
+  }
+ ],
+ "trTum": {
+  "Sürüm 1.0 · 19 Ağustos 2026": [
+   "uye #/bilimsel-kaynaklar?hal=cevrimdisi",
+   "uye #/bilimsel-kaynaklar",
+   "misafir #/bilimsel-kaynaklar"
+  ],
+  "7 başlık": [
+   "uye #/bilimsel-kaynaklar?hal=cevrimdisi",
+   "uye #/bilimsel-kaynaklar",
+   "misafir #/bilimsel-kaynaklar"
+  ],
+  "Başvuru ve talepler için": [
+   "uye #/bilimsel-kaynaklar?hal=cevrimdisi",
+   "uye #/bilimsel-kaynaklar",
+   "misafir #/bilimsel-kaynaklar"
+  ],
+  "Bu bölüm": [
+   "uye #/bilimsel-kaynaklar?hal=kilitli"
+  ],
+  "üyelikte. Pro planları henüz satışa açılmadı; bugün Pro için ödeme alınmıyor.": [
+   "uye #/bilimsel-kaynaklar?hal=kilitli"
+  ],
+  "Fiyatlar örnektir; Pro ve Pro Max için tutar henüz belirlenmedi.": [
+   "uye #/bilimsel-kaynaklar?hal=kilitli"
+  ],
+  "Gelişmiş programlar": [
+   "uye #/bilimsel-kaynaklar?hal=kilitli"
+  ],
+  "Kişisel beslenme planı ve PDF çıktısı": [
+   "uye #/bilimsel-kaynaklar?hal=kilitli"
+  ],
+  "Gelişmiş menü planlama": [
+   "uye #/bilimsel-kaynaklar?hal=kilitli"
+  ],
+  "Sınırsız kayıt geçmişi": [
+   "uye #/bilimsel-kaynaklar?hal=kilitli"
+  ],
+  "Sağlık dosyası: belge, tahlil ve dışa aktarım": [
+   "uye #/bilimsel-kaynaklar?hal=kilitli"
+  ]
+ },
+ "eksikTum": {
+  "Sürüm 1.0 · 19 Ağustos 2026": [
+   "uye #/bilimsel-kaynaklar?hal=cevrimdisi",
+   "uye #/bilimsel-kaynaklar",
+   "misafir #/bilimsel-kaynaklar"
+  ],
+  "7 başlık": [
+   "uye #/bilimsel-kaynaklar?hal=cevrimdisi",
+   "uye #/bilimsel-kaynaklar",
+   "misafir #/bilimsel-kaynaklar"
+  ],
+  "Başvuru ve talepler için": [
+   "uye #/bilimsel-kaynaklar?hal=cevrimdisi",
+   "uye #/bilimsel-kaynaklar",
+   "misafir #/bilimsel-kaynaklar"
+  ],
+  "Bu bölüm **Pro** üyelikte. Pro planları henüz satışa açılmadı; bugün Pro için ödeme alınmıyor.": [
+   "uye #/bilimsel-kaynaklar?hal=kilitli"
+  ],
+  "Fiyatlar örnektir; Pro ve Pro Max için tutar henüz belirlenmedi.": [
+   "uye #/bilimsel-kaynaklar?hal=kilitli"
+  ],
+  "Gelişmiş programlar": [
+   "uye #/bilimsel-kaynaklar?hal=kilitli"
+  ],
+  "Kişisel beslenme planı ve PDF çıktısı": [
+   "uye #/bilimsel-kaynaklar?hal=kilitli"
+  ],
+  "Gelişmiş menü planlama": [
+   "uye #/bilimsel-kaynaklar?hal=kilitli"
+  ],
+  "Sınırsız kayıt geçmişi": [
+   "uye #/bilimsel-kaynaklar?hal=kilitli"
+  ],
+  "Sağlık dosyası: belge, tahlil ve dışa aktarım": [
+   "uye #/bilimsel-kaynaklar?hal=kilitli"
+  ]
+ }
+}

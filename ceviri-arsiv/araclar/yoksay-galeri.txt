@@ -1,0 +1,133 @@
+# galeri: görünmeyen ya da çevrilmeyecek adaylar. Satır başına bir tam metin.
+# kanon/galeri.js oge() ilk argümanı: bileşen/belirteç adı, <code> içinde gösterilir; kanon/dd-dil.js code içini çevirmez (kod adı, dilden bağımsız).
+--dd-m-* --dd-e-* --dd-spring-*
+DD.ikonKutu
+DD.avatar
+DD.gorsel / DD.kucukFoto
+DD.rozet
+DD.durumRozet
+DD.madalya / DD.sayacRozet
+DD.cip / DD.cipler
+DD.segment
+DD.sekmeler / DD.gunSekme
+DD.adimGosterge / DD.ilerleme
+DD.btn
+DD.btn tur:secondary
+DD.btn tur:text
+DD.btn tur:yikici
+DD.btn tur:yikici-ikincil
+DD.btn tur:yikici-metin
+DD.btn tur:tonal
+DD.btn boyut:sm / tam
+DD.btnIkili
+DD.ikonBtn
+DD.fab
+DD.uzunBas
+DD.input / DD.secAlan
+DD.alan
+DD.saatSec / DD.takvimAlan
+DD.arama + DD.aramaKur
+DD.slider
+DD.stepper
+DD.toggle / DD.checkbox / DD.radio
+DD.porsiyon / DD.kesirIzgara
+DD.puan
+DD.saatKadran
+DD.saatKadran min, max
+DD.takvim
+DD.ustBar tur:sekme
+DD.ustBar tur:alt
+DD.ustBar tur:modal
+DD.ustBar tur:banner
+DD.altMenu
+DD.menu
+DD.sheet / DD.filtreSheet / DD.takvimSheet / DD.paylas
+DD.dialog / DD.toast
+DD.bant
+DD.ipucu / DD.bilgi / DD.veriYok / DD.cevrimdisi
+DD.bos
+DD.hataEkran
+DD.hataEkran sunucu
+DD.premiumKilit
+DD.girisGerekli / DD.cevrimdisi
+DD.durumSahne
+DD.izinIstemi
+DD.iskelet
+DD.satir / DD.satirlar / DD.satirKap
+DD.parcali
+DD.bas / DD.bolum
+DD.stat / DD.ozet
+DD.akordiyon / DD.ako
+DD.kubbe
+DD.kubbe perde:kart
+DD.gulucuk
+DD.profilBas
+DD.banner
+DD.altEylem / DD.kayanBar
+ana-v3: DD.heroAna + DD.bolumler
+Bugün hali: DD.heroAna icerik
+DD.acilis
+DD.karsilamaKabuk
+liste-v2: DD.listeArac
+liste görünümü, boş sonuç, sıralama
+detay-v2: DD.detay
+DD.ogunListe / DD.ogunKart
+DD.besinSatir
+DD.programKart
+DD.icerikKart
+DD.icerikBlok
+DD.eylemKart / DD.kart
+DD.metrikKart
+DD.diyetisyenKart tur:liste
+DD.diyetisyenKart kart / satir
+DD.suKart
+DD.tabakBolme + DD.tabakOranlar
+DD.tabakBolme bos
+DD.zamanCizelge
+DD.rozetIzgara
+DD.kilitEkrani öğün
+DD.kilitEkrani
+DD.saglikUyari
+DD.suMiktarlar / DD.suHafta
+DD.duygu
+DD.paketler
+DD.bildirimSatir
+DD.yorum / DD.yorumBolumu
+DD.icgoruKart / DD.soruCipleri
+DD.randevuSatir / DD.belgeSatir / DD.gorevSatir / DD.gizlilikBant
+DD.slotlar / DD.modulListe / DD.fotoIzgara
+DD.halka
+DD.halka foto, hedefin üstünde
+DD.gulucuk + DD.halka foto
+DD.halkaMini
+DD.makroCubuk
+DD.orucSayac
+DD.orucPil / DD.pencereBant
+DD.dengeSkor
+DD.grafik
+DD.grafikKart + DD.grafik
+DD.yolculuk / DD.geriSayim
+DD.fazCizelge
+DD.kiyasTablo
+DD.tamamlanmaKart
+DD.skorRozet / DD.skorKart / DD.uyumRozet
+DD.icerikUyari / DD.madde / DD.etiketJeton
+DD.tahlilSatir
+DD.ogunKart foto
+DD.tabakSerit
+DD.tabakIzgara
+DD.oneriNot / DD.kayitKaynak
+DD.kamera
+DD.kamera + DD.belge
+DD.kameraIzinSahne
+DD.vizor
+DD.bbox
+DD.aiSatir / DD.varsayim
+DD.tabagimBar
+DD.oneriKart
+DD.sesDalga / DD.transkript
+DD.balon / DD.mesajGiris
+DD.analizAdimlari
+DD.onbSablon + DD.secimler
+DD.onbSablon + DD.slider
+DD.secimler

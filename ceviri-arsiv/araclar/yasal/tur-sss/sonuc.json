@@ -1,0 +1,304 @@
+{
+ "ozet": {
+  "tarih": "2026-11-11T13:36:50.776Z",
+  "genislik": 390,
+  "enjekte": false,
+  "sayfa": 7,
+  "rota": 1,
+  "rotaToplam": 95,
+  "trKalan": 10,
+  "trGorunur": 10,
+  "eksik": 9,
+  "tasmaSayfa": 0,
+  "hataSayfa": 0,
+  "dilEnDegil": []
+ },
+ "sayfalar": [
+  {
+   "url": "#/sss",
+   "kip": "misafir",
+   "hal": "",
+   "ekran": "kurumsal",
+   "son": "#/sss",
+   "dil": "en",
+   "tr": [
+    {
+     "m": "Pro ve ödeme: 3 soru.",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Sorunu birkaç kelimeyle yaz",
+     "tur": "placeholder",
+     "gorunur": true
+    },
+    {
+     "m": "Sorunu birkaç kelimeyle yaz",
+     "tur": "aria-label",
+     "gorunur": true
+    }
+   ],
+   "eksik": [
+    "Pro ve ödeme: 3 soru.",
+    "Sorunu birkaç kelimeyle yaz"
+   ],
+   "tasma": [],
+   "sw": 0,
+   "kesik": [],
+   "hata": [],
+   "popup": []
+  },
+  {
+   "url": "#/sss",
+   "kip": "uye",
+   "hal": "",
+   "ekran": "kurumsal",
+   "son": "#/sss",
+   "dil": "en",
+   "tr": [
+    {
+     "m": "Pro ve ödeme: 3 soru.",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Sorunu birkaç kelimeyle yaz",
+     "tur": "placeholder",
+     "gorunur": true
+    },
+    {
+     "m": "Sorunu birkaç kelimeyle yaz",
+     "tur": "aria-label",
+     "gorunur": true
+    }
+   ],
+   "eksik": [
+    "Pro ve ödeme: 3 soru.",
+    "Sorunu birkaç kelimeyle yaz"
+   ],
+   "tasma": [],
+   "sw": 0,
+   "kesik": [],
+   "hata": [],
+   "popup": [
+    {
+     "tetik": "Menu",
+     "tr": [],
+     "tasma": []
+    }
+   ]
+  },
+  {
+   "url": "#/sss?hal=cevrimdisi",
+   "kip": "uye",
+   "hal": "cevrimdisi",
+   "ekran": "kurumsal",
+   "son": "#/sss?hal=cevrimdisi",
+   "dil": "en",
+   "tr": [
+    {
+     "m": "Pro ve ödeme: 3 soru.",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Sorunu birkaç kelimeyle yaz",
+     "tur": "placeholder",
+     "gorunur": true
+    },
+    {
+     "m": "Sorunu birkaç kelimeyle yaz",
+     "tur": "aria-label",
+     "gorunur": true
+    }
+   ],
+   "eksik": [
+    "Pro ve ödeme: 3 soru.",
+    "Sorunu birkaç kelimeyle yaz"
+   ],
+   "tasma": [],
+   "sw": 0,
+   "kesik": [],
+   "hata": [],
+   "popup": []
+  },
+  {
+   "url": "#/sss?hal=giris",
+   "kip": "uye",
+   "hal": "giris",
+   "ekran": "kurumsal",
+   "son": "#/sss?hal=giris",
+   "dil": "en",
+   "tr": [],
+   "eksik": [],
+   "tasma": [],
+   "sw": 0,
+   "kesik": [],
+   "hata": [],
+   "popup": []
+  },
+  {
+   "url": "#/sss?hal=hata",
+   "kip": "uye",
+   "hal": "hata",
+   "ekran": "kurumsal",
+   "son": "#/sss?hal=hata",
+   "dil": "en",
+   "tr": [],
+   "eksik": [],
+   "tasma": [],
+   "sw": 0,
+   "kesik": [],
+   "hata": [],
+   "popup": []
+  },
+  {
+   "url": "#/sss?hal=kilitli",
+   "kip": "uye",
+   "hal": "kilitli",
+   "ekran": "kurumsal",
+   "son": "#/sss?hal=kilitli",
+   "dil": "en",
+   "tr": [
+    {
+     "m": "Bu bölüm",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "üyelikte. Pro planları henüz satışa açılmadı; bugün Pro için ödeme alınmıyor.",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Fiyatlar örnektir; Pro ve Pro Max için tutar henüz belirlenmedi.",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Gelişmiş programlar",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Kişisel beslenme planı ve PDF çıktısı",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Gelişmiş menü planlama",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Sınırsız kayıt geçmişi",
+     "tur": "metin",
+     "gorunur": true
+    },
+    {
+     "m": "Sağlık dosyası: belge, tahlil ve dışa aktarım",
+     "tur": "metin",
+     "gorunur": true
+    }
+   ],
+   "eksik": [
+    "Bu bölüm **Pro** üyelikte. Pro planları henüz satışa açılmadı; bugün Pro için ödeme alınmıyor.",
+    "Fiyatlar örnektir; Pro ve Pro Max için tutar henüz belirlenmedi.",
+    "Gelişmiş programlar",
+    "Kişisel beslenme planı ve PDF çıktısı",
+    "Gelişmiş menü planlama",
+    "Sınırsız kayıt geçmişi",
+    "Sağlık dosyası: belge, tahlil ve dışa aktarım"
+   ],
+   "tasma": [],
+   "sw": 0,
+   "kesik": [],
+   "hata": [],
+   "popup": []
+  },
+  {
+   "url": "#/sss?hal=yukleniyor",
+   "kip": "uye",
+   "hal": "yukleniyor",
+   "ekran": "kurumsal",
+   "son": "#/sss?hal=yukleniyor",
+   "dil": "en",
+   "tr": [],
+   "eksik": [],
+   "tasma": [],
+   "sw": 0,
+   "kesik": [],
+   "hata": [],
+   "popup": []
+  }
+ ],
+ "trTum": {
+  "Pro ve ödeme: 3 soru.": [
+   "uye #/sss?hal=cevrimdisi",
+   "uye #/sss",
+   "misafir #/sss"
+  ],
+  "Sorunu birkaç kelimeyle yaz": [
+   "uye #/sss?hal=cevrimdisi",
+   "uye #/sss",
+   "misafir #/sss"
+  ],
+  "Bu bölüm": [
+   "uye #/sss?hal=kilitli"
+  ],
+  "üyelikte. Pro planları henüz satışa açılmadı; bugün Pro için ödeme alınmıyor.": [
+   "uye #/sss?hal=kilitli"
+  ],
+  "Fiyatlar örnektir; Pro ve Pro Max için tutar henüz belirlenmedi.": [
+   "uye #/sss?hal=kilitli"
+  ],
+  "Gelişmiş programlar": [
+   "uye #/sss?hal=kilitli"
+  ],
+  "Kişisel beslenme planı ve PDF çıktısı": [
+   "uye #/sss?hal=kilitli"
+  ],
+  "Gelişmiş menü planlama": [
+   "uye #/sss?hal=kilitli"
+  ],
+  "Sınırsız kayıt geçmişi": [
+   "uye #/sss?hal=kilitli"
+  ],
+  "Sağlık dosyası: belge, tahlil ve dışa aktarım": [
+   "uye #/sss?hal=kilitli"
+  ]
+ },
+ "eksikTum": {
+  "Pro ve ödeme: 3 soru.": [
+   "uye #/sss?hal=cevrimdisi",
+   "uye #/sss",
+   "misafir #/sss"
+  ],
+  "Sorunu birkaç kelimeyle yaz": [
+   "uye #/sss?hal=cevrimdisi",
+   "uye #/sss",
+   "misafir #/sss"
+  ],
+  "Bu bölüm **Pro** üyelikte. Pro planları henüz satışa açılmadı; bugün Pro için ödeme alınmıyor.": [
+   "uye #/sss?hal=kilitli"
+  ],
+  "Fiyatlar örnektir; Pro ve Pro Max için tutar henüz belirlenmedi.": [
+   "uye #/sss?hal=kilitli"
+  ],
+  "Gelişmiş programlar": [
+   "uye #/sss?hal=kilitli"
+  ],
+  "Kişisel beslenme planı ve PDF çıktısı": [
+   "uye #/sss?hal=kilitli"
+  ],
+  "Gelişmiş menü planlama": [
+   "uye #/sss?hal=kilitli"
+  ],
+  "Sınırsız kayıt geçmişi": [
+   "uye #/sss?hal=kilitli"
+  ],
+  "Sağlık dosyası: belge, tahlil ve dışa aktarım": [
+   "uye #/sss?hal=kilitli"
+  ]
+ }
+}

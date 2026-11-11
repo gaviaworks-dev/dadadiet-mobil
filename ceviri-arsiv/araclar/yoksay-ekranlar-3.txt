@@ -1,0 +1,54 @@
+# ekranlar-3: görünmeyen ya da parça adaylar. Satır başına bir tam metin (eksik-ekranlar-3.txt'teki gibi).
+# Kod/kimlik dizgisi: fatura numarası, ISO tarih eki, yönelme eki ünlü kümeleri (ekranda görünmez).
+DD-2026-00{}
+{}T{}:00+03:00
+aeıioöuü
+eiöü
+# Şablon parçası: ekranda yalnız tam metnin içinde görünür, tam metin dil/en/ekranlar-3.js'te kalıpla (ya da regex işleviyle) çevrili.
+{} geç
+**Yedin**{}
+{} kg {}
+Sana {} {} program
+en yakın
+**{}** {} ve **{}** tarihinde bitiyor.{}
+**{}** programında **{}. gündesin**.
+**{}** henüz başlamadı.
+{} Bırakırsan öğünleri Bugün ekranından kalkar; **kayıtların silinmez**.
+, en çok seçilen plan
+{} saatlik orucun şimdi başlar.{}
+{} kayıtların
+Yeni sağlık kaydın **hesabına aktarılmaz**, hassasiyetlerin önerilerde kullanılmaz{}. Mevcut kayıtların sen silmedikçe saklanır.
+{} cihaz paylaşımı {}
+# Veri cümlesinde koyu yapılan öbek (ekran vurgula/replace): tam cümle başka grubun sözlüğünde; koyu öbeği dil/en/ekranlar-3.js başındaki OBEK kalıbı eşler.
+en belirleyici adımı
+uygun programların
+Uyumsuz programları
+uzman desteğiyle
+listeden çıkarıyoruz
+daha uzun planları
+kişiye özel tıbbi ya da beslenme önerisi değildir
+sağlık teşhisi koymaz
+eşleşme nedenleri
+en uygun uzmanlık alanını
+nasıl buluşacağını
+# Sağlık ölçüm cümlesi parçaları ("Son bir ayda kilon **1,2 kg azaldı**."): tam cümle regex işleviyle çevrili.
+bel ölçün
+yağ oranın
+iki haftada
+bir ayda
+üç ayda
+altı ayda
+bir yılda
+# telefon / dd-cihaz şablon parçaları (erişilebilirlik etiketleri ve birleşik metin): tam metin regex işleviyle çevrili.
+{}T{}:00
+{} {} görüşme
+, gece görünümü
+StandBy{}: Kalori ve {} widget’ları
+, oruç sayacı {}
+iPhone kilit ekranı: Dada Diet kilit ekranı widget’ları{}
+{}: Dinamik Ada {} hali
+{}: Su ekle {}
+{} komutu: {}. Sonuç: {}
+{}’ye söyle
+Geçen{}
+, {} yeni mesaj
